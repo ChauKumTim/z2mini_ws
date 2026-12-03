@@ -1,0 +1,4 @@
+source;share/z2mini_msgs/local_setup.bash
+source;share/z2mini_msgs/local_setup.dsv
+source;share/z2mini_msgs/local_setup.sh
+source;share/z2mini_msgs/local_setup.zsh

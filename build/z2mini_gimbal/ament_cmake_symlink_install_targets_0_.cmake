@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/gimbal_node" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/video_node" "TARGETS" "gimbal_node" "video_node" "DESTINATION" "lib/z2mini_gimbal")

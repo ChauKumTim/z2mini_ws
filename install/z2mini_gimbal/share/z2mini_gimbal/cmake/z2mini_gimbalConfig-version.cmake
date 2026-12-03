@@ -1,0 +1,1 @@
+/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/ament_cmake_core/z2mini_gimbalConfig-version.cmake

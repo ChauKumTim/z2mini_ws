@@ -1,0 +1,28 @@
+[ 20%] Built target gtest_main
+[ 40%] Built target gtest
+[ 60%] Built target gimbal_node
+[ 80%] Built target video_node
+[100%] Built target test_protocol
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/gimbal_node
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/video_node
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/gcu_protocol.hpp
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/udp_link.hpp
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/config/params.yaml
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/launch/z2mini.launch.py
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/package_run_dependencies/z2mini_gimbal
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/parent_prefix_path/z2mini_gimbal
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.sh
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.dsv
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.bash
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.sh
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.zsh
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.dsv
+-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.dsv
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/packages/z2mini_gimbal
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig.cmake
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig-version.cmake
+-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.xml

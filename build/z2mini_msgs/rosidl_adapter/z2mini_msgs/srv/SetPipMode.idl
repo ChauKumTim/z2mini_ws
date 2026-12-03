@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from z2mini_msgs/srv/SetPipMode.srv
+// generated code does not contain a copyright notice
+
+
+module z2mini_msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "0 = cycle to next option, 1..4 = specific picture-in-picture mode")
+    struct SetPipMode_Request {
+      uint8 mode;
+    };
+    struct SetPipMode_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

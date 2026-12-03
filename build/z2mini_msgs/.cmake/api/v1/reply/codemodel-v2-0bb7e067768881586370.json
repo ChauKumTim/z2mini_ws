@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-cdee50cf27ae22de5502.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "z2mini_msgs__py",
+					"jsonFile" : "directory-z2mini_msgs__py-922b9689b55657c096c0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/z2mini_msgs__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "z2mini_msgs__rs",
+					"jsonFile" : "directory-z2mini_msgs__rs-b9edf72d68cbb7180a19.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/z2mini_msgs__rs",
+					"targetIndexes" : 
+					[
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "z2mini_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_z2mini_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_z2mini_msgs_egg-58ddcd9b6f9915d94d0c.json",
+					"name" : "ament_cmake_python_build_z2mini_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_z2mini_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_z2mini_msgs-17c918f79895e311d1c0.json",
+					"name" : "ament_cmake_python_symlink_z2mini_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-214c2e15c213bf016456.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs-ed07d70f8fa5d1ea09b1.json",
+					"name" : "z2mini_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__cpp-74378688b4ce5043907e.json",
+					"name" : "z2mini_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "z2mini_msgs__py::@6b8a4abc462c9c0a149e",
+					"jsonFile" : "target-z2mini_msgs__py-7232e38ec91c32d09283.json",
+					"name" : "z2mini_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_generator_c-e3b05cb92b41e9242f71.json",
+					"name" : "z2mini_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_generator_py-4f14dc53198911782948.json",
+					"name" : "z2mini_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_generator_type_description-dcd52b66b239b9651bb2.json",
+					"name" : "z2mini_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_c-8e5340f5dda40ba89041.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_cpp-12de7d6d1c6ec6f812dc.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_fastrtps_c-d74c5bbbf23a0578c8fa.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_fastrtps_cpp-b1f3cc36323c40f10eb3.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_introspection_c-6517b69b715222e7a4b3.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs__rosidl_typesupport_introspection_cpp-1b261aeb4864311f6427.json",
+					"name" : "z2mini_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "z2mini_msgs__rs::@a6e3b39c31e083038da1",
+					"jsonFile" : "target-z2mini_msgs__rs-64a7c1ea884dfa331773.json",
+					"name" : "z2mini_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs_s__rosidl_typesupport_c-8dedac728b5fd1f4c49f.json",
+					"name" : "z2mini_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs_s__rosidl_typesupport_fastrtps_c-6bb8a0fc951405524752.json",
+					"name" : "z2mini_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs_s__rosidl_typesupport_introspection_c-aee78aac7f00c92c5c05.json",
+					"name" : "z2mini_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "z2mini_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-z2mini_msgs_uninstall-0ce550af3dd53672c77b.json",
+					"name" : "z2mini_msgs_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs",
+		"source" : "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

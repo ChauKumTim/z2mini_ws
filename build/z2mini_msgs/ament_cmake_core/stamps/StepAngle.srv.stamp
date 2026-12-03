@@ -1,0 +1,9 @@
+# Move the gimbal by a small angle step in angle mode (0x10): pitch from gravity, yaw from the
+# robot's front. Steps accumulate on the last target; recentre resets the target to 0, 0.
+float32 d_pitch_deg   # + = up
+float32 d_yaw_deg     # + = right
+---
+bool success
+string message
+float32 target_pitch_deg
+float32 target_yaw_deg

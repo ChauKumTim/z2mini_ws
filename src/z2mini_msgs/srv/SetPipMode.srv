@@ -1,0 +1,5 @@
+# 0 = cycle to next option, 1..4 = specific picture-in-picture mode
+uint8 mode
+---
+bool success
+string message

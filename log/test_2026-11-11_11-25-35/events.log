@@ -1,0 +1,101 @@
+[0.000000] (-) TimerEvent: {}
+[0.000666] (z2mini_gimbal) JobQueued: {'identifier': 'z2mini_gimbal', 'dependencies': OrderedDict({'z2mini_msgs': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs', 'z2mini_gimbal': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal'})}
+[0.000774] (z2mini_gimbal) JobStarted: {'identifier': 'z2mini_gimbal'}
+[0.024828] (z2mini_gimbal) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/3452-9-intern-Laptop_TIME25960310', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'intern', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/intern', 'OLDPWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '3062', 'SYSTEMD_EXEC_PID': '3452', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '212138', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'intern', 'JOURNAL_STREAM': '9:32019', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'intern', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/intern/.local/bin:/home/intern/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/intern-Laptop:@/tmp/.ICE-unix/3406,unix/intern-Laptop:/tmp/.ICE-unix/3406', 'INVOCATION_ID': '8869e3120ff043a7ad42e78b26084d34', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'TMMS_WS_PATH': '/home/intern/Desktop/kumtim/all_ws/tmms_ws', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '69', 'AMENT_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:6b4248ac-dd81-409a-b486-4818acf66a28', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.032712] (z2mini_gimbal) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/CTestConfiguration.ini\n'}
+[0.033159] (z2mini_gimbal) StdoutLine: {'line': b'Parse Config file:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/CTestConfiguration.ini\n'}
+[0.033231] (z2mini_gimbal) StdoutLine: {'line': b'   Site: intern-Laptop\n'}
+[0.033301] (z2mini_gimbal) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.033366] (z2mini_gimbal) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.033473] (z2mini_gimbal) StdoutLine: {'line': b'Create new tag: 20261111-0325 - Experimental\n'}
+[0.033579] (z2mini_gimbal) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/CTestConfiguration.ini\n'}
+[0.033642] (z2mini_gimbal) StdoutLine: {'line': b'Parse Config file:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/CTestConfiguration.ini\n'}
+[0.033702] (z2mini_gimbal) StdoutLine: {'line': b'Test project /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal\n'}
+[0.033759] (z2mini_gimbal) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.033814] (z2mini_gimbal) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.033871] (z2mini_gimbal) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.033927] (z2mini_gimbal) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.033983] (z2mini_gimbal) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.034041] (z2mini_gimbal) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.034105] (z2mini_gimbal) StdoutLine: {'line': b'test 1\n'}
+[0.034165] (z2mini_gimbal) StdoutLine: {'line': b'    Start 1: test_protocol\n'}
+[0.034217] (z2mini_gimbal) StdoutLine: {'line': b'\n'}
+[0.034277] (z2mini_gimbal) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_results/z2mini_gimbal/test_protocol.gtest.xml" "--package-name" "z2mini_gimbal" "--output-file" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/ament_cmake_gtest/test_protocol.txt" "--command" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_protocol" "--gtest_output=xml:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_results/z2mini_gimbal/test_protocol.gtest.xml"\n'}
+[0.034340] (z2mini_gimbal) StdoutLine: {'line': b'1: Working Directory: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal\n'}
+[0.034401] (z2mini_gimbal) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.077002] (z2mini_gimbal) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal':\n"}
+[0.077182] (z2mini_gimbal) StdoutLine: {'line': b'1:  - /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_protocol --gtest_output=xml:/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_results/z2mini_gimbal/test_protocol.gtest.xml\n'}
+[0.081945] (z2mini_gimbal) StdoutLine: {'line': b'1: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.082140] (z2mini_gimbal) StdoutLine: {'line': b'1: [==========] Running 17 tests from 5 test suites.\n'}
+[0.082208] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] Global test environment set-up.\n'}
+[0.082264] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from Crc\n'}
+[0.082366] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Crc.Appendix1FullHostPacket\n'}
+[0.082423] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Crc.Appendix1FullHostPacket (0 ms)\n'}
+[0.082497] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from Crc (0 ms total)\n'}
+[0.082547] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.082595] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 11 tests from Encode\n'}
+[0.082644] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.NullCommand\n'}
+[0.082690] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.NullCommand (0 ms)\n'}
+[0.082732] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.PitchControlPlus100\n'}
+[0.082784] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.PitchControlPlus100 (0 ms)\n'}
+[0.082837] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.PitchControlMinus100\n'}
+[0.082889] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.PitchControlMinus100 (0 ms)\n'}
+[0.082938] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.HeadLockYawRate10dps\n'}
+[0.082987] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.HeadLockYawRate10dps (0 ms)\n'}
+[0.083039] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.Neutral\n'}
+[0.083095] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.Neutral (0 ms)\n'}
+[0.083151] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.AngleControlPitch45Yaw60\n'}
+[0.083226] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.AngleControlPitch45Yaw60 (0 ms)\n'}
+[0.083275] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.EulerPitchMinus45\n'}
+[0.083325] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.EulerPitchMinus45 (0 ms)\n'}
+[0.083378] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.ClickToAimWithParams\n'}
+[0.083430] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.ClickToAimWithParams (0 ms)\n'}
+[0.083508] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.PipMode3AndNext\n'}
+[0.083561] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.PipMode3AndNext (0 ms)\n'}
+[0.083612] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.OsdOnOff\n'}
+[0.083663] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.OsdOnOff (0 ms)\n'}
+[0.083715] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Encode.Shutter\n'}
+[0.083790] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Encode.Shutter (0 ms)\n'}
+[0.083839] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 11 tests from Encode (0 ms total)\n'}
+[0.083887] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.083938] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 3 tests from Decode\n'}
+[0.083986] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Decode.Appendix2Reply\n'}
+[0.084034] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Decode.Appendix2Reply (0 ms)\n'}
+[0.084089] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Decode.RejectsBadCrcHeaderLength\n'}
+[0.084135] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Decode.RejectsBadCrcHeaderLength (0 ms)\n'}
+[0.084180] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Decode.PipModeAndStatusBits\n'}
+[0.084227] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Decode.PipModeAndStatusBits (0 ms)\n'}
+[0.084273] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 3 tests from Decode (0 ms total)\n'}
+[0.084319] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.084366] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from Stream\n'}
+[0.084412] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] Stream.ReassemblesSplitAndGarbage\n'}
+[0.084458] (z2mini_gimbal) StdoutLine: {'line': b'1: [       OK ] Stream.ReassemblesSplitAndGarbage (0 ms)\n'}
+[0.084504] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from Stream (0 ms total)\n'}
+[0.084549] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.084595] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from RealPod\n'}
+[0.084641] (z2mini_gimbal) StdoutLine: {'line': b'1: [ RUN      ] RealPod.CapturedRepliesDecode\n'}
+[0.084695] (z2mini_gimbal) StdoutLine: {'line': b'1: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal/test/test_protocol.cpp:264: Skipped\n'}
+[0.084743] (z2mini_gimbal) StdoutLine: {'line': b'1: no captured replies in test/data yet\n'}
+[0.084790] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.084835] (z2mini_gimbal) StdoutLine: {'line': b'1: [  SKIPPED ] RealPod.CapturedRepliesDecode (0 ms)\n'}
+[0.084881] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] 1 test from RealPod (0 ms total)\n'}
+[0.084929] (z2mini_gimbal) StdoutLine: {'line': b'1: \n'}
+[0.084975] (z2mini_gimbal) StdoutLine: {'line': b'1: [----------] Global test environment tear-down\n'}
+[0.085021] (z2mini_gimbal) StdoutLine: {'line': b'1: [==========] 17 tests from 5 test suites ran. (0 ms total)\n'}
+[0.085067] (z2mini_gimbal) StdoutLine: {'line': b'1: [  PASSED  ] 16 tests.\n'}
+[0.085117] (z2mini_gimbal) StdoutLine: {'line': b'1: [  SKIPPED ] 1 test, listed below:\n'}
+[0.085164] (z2mini_gimbal) StdoutLine: {'line': b'1: [  SKIPPED ] RealPod.CapturedRepliesDecode\n'}
+[0.085211] (z2mini_gimbal) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.085259] (z2mini_gimbal) StdoutLine: {'line': b"1: -- run_test.py: inject classname prefix into gtest result file '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_results/z2mini_gimbal/test_protocol.gtest.xml'\n"}
+[0.085307] (z2mini_gimbal) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal/test_results/z2mini_gimbal/test_protocol.gtest.xml'\n"}
+[0.092994] (z2mini_gimbal) StdoutLine: {'line': b'1/1 Test #1: test_protocol ....................   Passed    0.06 sec\n'}
+[0.093328] (z2mini_gimbal) StdoutLine: {'line': b'\n'}
+[0.093434] (z2mini_gimbal) StdoutLine: {'line': b'\x1b[0;32m100% tests passed\x1b[0;0m, 0 tests failed\x1b[0;0m out of 1\n'}
+[0.093497] (z2mini_gimbal) StdoutLine: {'line': b'\n'}
+[0.093546] (z2mini_gimbal) StdoutLine: {'line': b'Label Time Summary:\n'}
+[0.093594] (z2mini_gimbal) StdoutLine: {'line': b'gtest    =   0.06 sec*proc (1 test)\n'}
+[0.093642] (z2mini_gimbal) StdoutLine: {'line': b'\n'}
+[0.093689] (z2mini_gimbal) StdoutLine: {'line': b'Total Test time (real) =   0.06 sec\n'}
+[0.098416] (z2mini_gimbal) CommandEnded: {'returncode': 0}
+[0.098652] (z2mini_gimbal) JobEnded: {'identifier': 'z2mini_gimbal', 'rc': 0}
+[0.099178] (-) EventReactorShutdown: {}

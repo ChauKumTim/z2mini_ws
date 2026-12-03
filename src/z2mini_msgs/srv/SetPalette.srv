@@ -1,0 +1,6 @@
+# Pod's own thermal palette (GCU order 0x2A). Which number is which palette is not documented;
+# see the z2mini_gimbal README "Pod palette discovery".
+uint8 mode   # 0 = next palette, 1..10 = palette number
+---
+bool success
+string message

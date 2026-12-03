@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from z2mini_msgs/srv/SetPalette.srv
+// generated code does not contain a copyright notice
+
+
+module z2mini_msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "Pod's own thermal palette (GCU order 0x2A). Which number is which palette is not documented;" "\n"
+      "see the z2mini_gimbal README \"Pod palette discovery\".")
+    struct SetPalette_Request {
+      @verbatim (language="comment", text=
+        "0 = next palette, 1..10 = palette number")
+      uint8 mode;
+    };
+    struct SetPalette_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

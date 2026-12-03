@@ -1,0 +1,51 @@
+gimbal_node:
+  ros__parameters:
+    pod_ip: "192.168.144.108"
+    transport: "udp"            # udp (pod 2337, local 2338) | tcp (pod 2332)
+    rate_hz: 50.0               # protocol wants 30-50 Hz
+    protocol_version: 2
+    command_timeout_s: 0.5      # no new command -> control values marked invalid
+    link_timeout_s: 0.5
+    command_repeat: 3           # ticks a mode/one-shot command is repeated before returning to null
+    # --- bench-safe limits; pod hardware: 150 deg/s, pitch -110..+120, yaw +-140
+    max_rate_deg_s: 10.0
+    pitch_min_deg: -110.0
+    pitch_max_deg: 120.0
+    yaw_min_deg: -140.0
+    yaw_max_deg: 140.0
+    roll_min_deg: -50.0
+    roll_max_deg: 50.0
+    rate_zoom_scaling: false    # PDF: rate resolution is 0.1/zoom deg/s; false = safe (slower at zoom>1)
+    # --- carrier attitude
+    carrier_source: "static"    # static (level, still) | imu
+    static_ins_valid: false     # set true only if the stand is level and the pod is not moving
+    imu_topic: "imu/data"
+    imu_timeout_s: 0.5
+    frame_id: "gimbal_link"
+    # --- gimbal/step_angle (UI arrows, angle mode 0x10)
+    step_max_deg: 5.0           # largest step accepted per call
+    step_hold_s: 1.5            # target re-sent this long after the last step
+    startup_pip_mode: 0         # pic-in-pic mode sent once on link (0 = leave as is; UI launch uses 1)
+
+video_node:
+  ros__parameters:
+    rtsp_url: "rtsp://192.168.144.108"
+    transport: "tcp"
+    frame_id: "camera_optical_frame"
+    topic: "/z2_camera/image_raw"   # the single, unsplit input stream (sensor_msgs/Image)
+    publish_raw: true                # raw 1080p is ~6 MB/frame; only sent when someone subscribes
+    # --- split pic-in-pic mode 1 (visible full screen + thermal inset) into two JPEG topics
+    split_pip: false
+    publish_compressed: false
+    rgb_topic: "/z2_rgb_cam/compressed"
+    thermal_topic: "/z2_thermal_cam/compressed"
+    thermal_roi: [1280, 0, 640, 480]   # x, y, w, h of the thermal inset in the 1920x1080 frame
+    jpeg_quality: 80
+    compressed_max_fps: 15.0
+    rgb_compressed_width: 1280      # 0 = full 1920
+    thermal_colormap: "iron"        # iron | inferno | jet | white_hot | black_hot | pod (= pod's own colours)
+    thermal_invert: false           # set true if hot shows up as cold
+    reconnect_s: 2.0
+    pipeline: >-
+      rtspsrc location={url} protocols={transport} latency=0 ! rtph264depay ! h264parse !
+      avdec_h264 ! videoconvert ! video/x-raw,format=BGR ! appsink drop=true sync=false max-buffers=1

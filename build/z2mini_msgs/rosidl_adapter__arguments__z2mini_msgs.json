@@ -1,0 +1,10 @@
+{
+  "package_name": "z2mini_msgs",
+  "non_idl_tuples": [
+    "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs:msg/GimbalCommand.msg",
+    "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs:msg/GimbalState.msg",
+    "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs:srv/SetPipMode.srv",
+    "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs:srv/StepAngle.srv",
+    "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_msgs:srv/SetPalette.srv"
+  ]
+}

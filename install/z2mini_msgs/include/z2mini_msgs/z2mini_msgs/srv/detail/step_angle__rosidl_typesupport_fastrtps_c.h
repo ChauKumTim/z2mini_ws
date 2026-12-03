@@ -1,0 +1,1 @@
+/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/rosidl_typesupport_fastrtps_c/z2mini_msgs/srv/detail/step_angle__rosidl_typesupport_fastrtps_c.h

@@ -1,0 +1,10 @@
+msg/GimbalCommand.idl
+msg/GimbalCommand.msg
+msg/GimbalState.idl
+msg/GimbalState.msg
+srv/SetPalette.idl
+srv/SetPalette.srv
+srv/SetPipMode.idl
+srv/SetPipMode.srv
+srv/StepAngle.idl
+srv/StepAngle.srv

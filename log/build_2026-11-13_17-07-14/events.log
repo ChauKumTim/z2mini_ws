@@ -1,0 +1,539 @@
+[0.000000] (-) TimerEvent: {}
+[0.000349] (z2mini_msgs) JobQueued: {'identifier': 'z2mini_msgs', 'dependencies': OrderedDict()}
+[0.000502] (z2mini_gimbal) JobQueued: {'identifier': 'z2mini_gimbal', 'dependencies': OrderedDict({'z2mini_msgs': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs'})}
+[0.000724] (z2mini_msgs) JobStarted: {'identifier': 'z2mini_msgs'}
+[0.007730] (z2mini_msgs) JobProgress: {'identifier': 'z2mini_msgs', 'progress': 'cmake'}
+[0.008416] (z2mini_msgs) JobProgress: {'identifier': 'z2mini_msgs', 'progress': 'build'}
+[0.008893] (z2mini_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs', '--', '-j20', '-l20'], 'cwd': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/intern', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-322_agent', 'USER': 'intern', 'SNAP_COMMON': '/var/snap/code/common', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/280/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}', 'FONTCONFIG_PATH': '/etc/fonts', 'GIT_EDITOR': 'true', 'GIO_MODULE_DIR': '/home/intern/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.322', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '573c524b9bdddf79baf6b985fb518362', 'HOME': '/home/intern', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'OLDPWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/intern/snap/code/280', 'GTK_PATH': '/snap/code/280/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-02a336aa-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/intern/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '3036', 'SYSTEMD_EXEC_PID': '3427', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '280', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7931', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'intern', 'SNAP_CONTEXT': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', 'JOURNAL_STREAM': '9:18099', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '69047191', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'intern', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/intern-Laptop:@/tmp/.ICE-unix/3381,unix/intern-Laptop:/tmp/.ICE-unix/3381', 'GTK_EXE_PREFIX': '/snap/code/280/usr', 'INVOCATION_ID': 'be4286a1890d49e097f4ba9d96abcd09', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/280/usr/share/code/resources/app/node-compile-cache', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/280', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_EFFORT': 'medium', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/280/usr/lib/locale', 'CLAUDE_PID': '9039', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'TMMS_WS_PATH': '/home/intern/Desktop/kumtim/all_ws/tmms_ws', 'SNAP_USER_COMMON': '/home/intern/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/intern/snap/code/280/.local/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '69', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SNAP_COOKIE': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/280/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': 'ebc9ba20-072e-4df9-a400-9bb1a640cf8c', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SNAP_NAME': 'code', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'VSCODE_NODE_COMPILE_CACHE_KIND': 'extension-host', 'CLAUDECODE': '1', 'GDK_PIXBUF_MODULE_FILE': '/home/intern/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs', 'VSCODE_CLI': '1', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/intern', 'VSCODE_CODE_CACHE_PATH': '/home/intern/.config/Code/CachedData/69047191fc427f2f92828279aae1d90d8eeda7ab', 'XDG_DATA_DIRS': '/home/intern/snap/code/280/.local/share:/home/intern/snap/code/280:/snap/code/280/usr/share:/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/intern/.vscode/extensions/anthropic.claude-code-2.1.322-linux-x64/resources/native-binary/claude', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/280', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/9039.sock', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '8037'}), 'shell': False}
+[0.038355] (z2mini_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099732] (-) TimerEvent: {}
+[0.117101] (z2mini_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.122570] (z2mini_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.124071] (z2mini_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.149367] (z2mini_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.171701] (z2mini_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.173018] (z2mini_msgs) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.199818] (-) TimerEvent: {}
+[0.300019] (-) TimerEvent: {}
+[0.400173] (-) TimerEvent: {}
+[0.420617] (z2mini_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.500266] (-) TimerEvent: {}
+[0.526785] (z2mini_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.600368] (-) TimerEvent: {}
+[0.674778] (z2mini_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.675808] (z2mini_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[0.700470] (-) TimerEvent: {}
+[0.800670] (-) TimerEvent: {}
+[0.888077] (z2mini_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[0.900756] (-) TimerEvent: {}
+[0.945063] (z2mini_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.954124] (z2mini_msgs) StdoutLine: {'line': b'-- Configuring done (0.9s)\n'}
+[0.987466] (z2mini_msgs) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.996913] (z2mini_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs\n'}
+[1.000855] (-) TimerEvent: {}
+[1.025383] (z2mini_msgs) StdoutLine: {'line': b'[  2%] Generating type hashes for ROS interfaces\n'}
+[1.025570] (z2mini_msgs) StdoutLine: {'line': b'[  2%] Generating Rust code for ROS interfaces\n'}
+[1.032148] (z2mini_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_symlink_z2mini_msgs\n'}
+[1.100942] (-) TimerEvent: {}
+[1.182113] (z2mini_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.194356] (z2mini_msgs) StdoutLine: {'line': b'writing z2mini_msgs.egg-info/PKG-INFO\n'}
+[1.194544] (z2mini_msgs) StdoutLine: {'line': b'writing dependency_links to z2mini_msgs.egg-info/dependency_links.txt\n'}
+[1.194637] (z2mini_msgs) StdoutLine: {'line': b'writing top-level names to z2mini_msgs.egg-info/top_level.txt\n'}
+[1.201037] (-) TimerEvent: {}
+[1.228229] (z2mini_msgs) StdoutLine: {'line': b"reading manifest file 'z2mini_msgs.egg-info/SOURCES.txt'\n"}
+[1.228635] (z2mini_msgs) StdoutLine: {'line': b"writing manifest file 'z2mini_msgs.egg-info/SOURCES.txt'\n"}
+[1.248548] (z2mini_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_z2mini_msgs_egg\n'}
+[1.301127] (-) TimerEvent: {}
+[1.365797] (z2mini_msgs) StdoutLine: {'line': b'[  2%] Built target z2mini_msgs__rosidl_generator_type_description\n'}
+[1.375719] (z2mini_msgs) StdoutLine: {'line': b'[  4%] Generating C code for ROS interfaces\n'}
+[1.384818] (z2mini_msgs) StdoutLine: {'line': b'[  5%] Generating C++ code for ROS interfaces\n'}
+[1.394082] (z2mini_msgs) StdoutLine: {'line': b'[  5%] Built target z2mini_msgs__rs\n'}
+[1.401201] (-) TimerEvent: {}
+[1.501324] (-) TimerEvent: {}
+[1.601505] (-) TimerEvent: {}
+[1.701744] (-) TimerEvent: {}
+[1.801873] (-) TimerEvent: {}
+[1.884222] (z2mini_msgs) StdoutLine: {'line': b'[  5%] Built target z2mini_msgs__cpp\n'}
+[1.901995] (-) TimerEvent: {}
+[1.944181] (z2mini_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_pip_mode__functions.c.o\n'}
+[1.944431] (z2mini_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_state__description.c.o\n'}
+[1.944507] (z2mini_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_state__type_support.c.o\n'}
+[1.945375] (z2mini_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/step_angle__description.c.o\n'}
+[1.945664] (z2mini_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_state__functions.c.o\n'}
+[1.945805] (z2mini_msgs) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_command__description.c.o\n'}
+[1.945876] (z2mini_msgs) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_command__functions.c.o\n'}
+[1.946135] (z2mini_msgs) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/step_angle__functions.c.o\n'}
+[1.946749] (z2mini_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/msg/detail/gimbal_command__type_support.c.o\n'}
+[1.946932] (z2mini_msgs) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/step_angle__type_support.c.o\n'}
+[1.947036] (z2mini_msgs) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_palette__functions.c.o\n'}
+[1.947375] (z2mini_msgs) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_pip_mode__description.c.o\n'}
+[1.948093] (z2mini_msgs) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_pip_mode__type_support.c.o\n'}
+[1.948233] (z2mini_msgs) StdoutLine: {'line': b'[ 24%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_palette__description.c.o\n'}
+[1.949743] (z2mini_msgs) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_c.dir/rosidl_generator_c/z2mini_msgs/srv/detail/set_palette__type_support.c.o\n'}
+[2.002070] (-) TimerEvent: {}
+[2.014737] (z2mini_msgs) StdoutLine: {'line': b'[ 26%] Linking C shared library libz2mini_msgs__rosidl_generator_c.so\n'}
+[2.048195] (z2mini_msgs) StdoutLine: {'line': b'[ 26%] Built target z2mini_msgs__rosidl_generator_c\n'}
+[2.059753] (z2mini_msgs) StdoutLine: {'line': b'[ 28%] Generating C type support for eProsima Fast-RTPS\n'}
+[2.060237] (z2mini_msgs) StdoutLine: {'line': b'[ 29%] Generating C introspection for ROS interfaces\n'}
+[2.061055] (z2mini_msgs) StdoutLine: {'line': b'[ 30%] Generating C++ type support dispatch for ROS interfaces\n'}
+[2.061351] (z2mini_msgs) StdoutLine: {'line': b'[ 32%] Generating C type support dispatch for ROS interfaces\n'}
+[2.062026] (z2mini_msgs) StdoutLine: {'line': b'[ 33%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[2.062621] (z2mini_msgs) StdoutLine: {'line': b'[ 34%] Generating C++ introspection for ROS interfaces\n'}
+[2.102167] (-) TimerEvent: {}
+[2.202354] (-) TimerEvent: {}
+[2.302565] (-) TimerEvent: {}
+[2.402760] (-) TimerEvent: {}
+[2.502952] (-) TimerEvent: {}
+[2.556840] (z2mini_msgs) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/z2mini_msgs/srv/step_angle__type_support.cpp.o\n'}
+[2.559509] (z2mini_msgs) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/z2mini_msgs/msg/gimbal_command__type_support.cpp.o\n'}
+[2.559817] (z2mini_msgs) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/z2mini_msgs/msg/gimbal_state__type_support.cpp.o\n'}
+[2.559945] (z2mini_msgs) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/z2mini_msgs/srv/set_pip_mode__type_support.cpp.o\n'}
+[2.561064] (z2mini_msgs) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/z2mini_msgs/srv/set_palette__type_support.cpp.o\n'}
+[2.594194] (z2mini_msgs) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/z2mini_msgs/srv/set_pip_mode__type_support.cpp.o\n'}
+[2.596662] (z2mini_msgs) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/z2mini_msgs/srv/step_angle__type_support.cpp.o\n'}
+[2.597030] (z2mini_msgs) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/z2mini_msgs/msg/gimbal_command__type_support.cpp.o\n'}
+[2.597161] (z2mini_msgs) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/z2mini_msgs/msg/gimbal_state__type_support.cpp.o\n'}
+[2.597719] (z2mini_msgs) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/z2mini_msgs/srv/set_palette__type_support.cpp.o\n'}
+[2.603075] (-) TimerEvent: {}
+[2.626460] (z2mini_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/z2mini_msgs/srv/detail/step_angle__type_support.cpp.o\n'}
+[2.626920] (z2mini_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/z2mini_msgs/msg/detail/gimbal_command__type_support.cpp.o\n'}
+[2.627064] (z2mini_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/z2mini_msgs/srv/detail/set_pip_mode__type_support.cpp.o\n'}
+[2.627158] (z2mini_msgs) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/z2mini_msgs/msg/detail/gimbal_state__type_support.cpp.o\n'}
+[2.627969] (z2mini_msgs) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/z2mini_msgs/srv/detail/set_palette__type_support.cpp.o\n'}
+[2.668012] (z2mini_msgs) StdoutLine: {'line': b'[ 56%] Linking CXX shared library libz2mini_msgs__rosidl_typesupport_c.so\n'}
+[2.685590] (z2mini_msgs) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/z2mini_msgs/msg/detail/gimbal_state__type_support.c.o\n'}
+[2.686261] (z2mini_msgs) StdoutLine: {'line': b'[ 58%] Building C object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/z2mini_msgs/msg/detail/gimbal_command__type_support.c.o\n'}
+[2.686399] (z2mini_msgs) StdoutLine: {'line': b'[ 60%] Building C object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/z2mini_msgs/srv/detail/step_angle__type_support.c.o\n'}
+[2.688170] (z2mini_msgs) StdoutLine: {'line': b'[ 61%] Building C object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/z2mini_msgs/srv/detail/set_pip_mode__type_support.c.o\n'}
+[2.697686] (z2mini_msgs) StdoutLine: {'line': b'[ 62%] Building C object CMakeFiles/z2mini_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/z2mini_msgs/srv/detail/set_palette__type_support.c.o\n'}
+[2.703194] (-) TimerEvent: {}
+[2.743123] (z2mini_msgs) StdoutLine: {'line': b'[ 62%] Built target z2mini_msgs__rosidl_typesupport_c\n'}
+[2.764160] (z2mini_msgs) StdoutLine: {'line': b'[ 64%] Linking C shared library libz2mini_msgs__rosidl_typesupport_introspection_c.so\n'}
+[2.803316] (-) TimerEvent: {}
+[2.807598] (z2mini_msgs) StdoutLine: {'line': b'[ 64%] Built target z2mini_msgs__rosidl_typesupport_introspection_c\n'}
+[2.830996] (z2mini_msgs) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/z2mini_msgs/msg/detail/dds_fastrtps/gimbal_command__type_support.cpp.o\n'}
+[2.831427] (z2mini_msgs) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/z2mini_msgs/srv/detail/dds_fastrtps/step_angle__type_support.cpp.o\n'}
+[2.831618] (z2mini_msgs) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/z2mini_msgs/srv/detail/dds_fastrtps/set_palette__type_support.cpp.o\n'}
+[2.833797] (z2mini_msgs) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/z2mini_msgs/srv/detail/dds_fastrtps/set_pip_mode__type_support.cpp.o\n'}
+[2.837600] (z2mini_msgs) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/z2mini_msgs/msg/detail/dds_fastrtps/gimbal_state__type_support.cpp.o\n'}
+[2.897098] (z2mini_msgs) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/z2mini_msgs/msg/detail/gimbal_command__type_support_c.cpp.o\n'}
+[2.898032] (z2mini_msgs) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/z2mini_msgs/srv/detail/set_pip_mode__type_support_c.cpp.o\n'}
+[2.899385] (z2mini_msgs) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/z2mini_msgs/msg/detail/gimbal_state__type_support_c.cpp.o\n'}
+[2.901672] (z2mini_msgs) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/z2mini_msgs/srv/detail/set_palette__type_support_c.cpp.o\n'}
+[2.902014] (z2mini_msgs) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/z2mini_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/z2mini_msgs/srv/detail/step_angle__type_support_c.cpp.o\n'}
+[2.903399] (-) TimerEvent: {}
+[3.004093] (-) TimerEvent: {}
+[3.104334] (-) TimerEvent: {}
+[3.207193] (-) TimerEvent: {}
+[3.213659] (z2mini_msgs) StdoutLine: {'line': b'[ 78%] Linking CXX shared library libz2mini_msgs__rosidl_typesupport_cpp.so\n'}
+[3.307324] (-) TimerEvent: {}
+[3.310332] (z2mini_msgs) StdoutLine: {'line': b'[ 80%] Linking CXX shared library libz2mini_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[3.345223] (z2mini_msgs) StdoutLine: {'line': b'[ 80%] Built target z2mini_msgs__rosidl_typesupport_cpp\n'}
+[3.407446] (-) TimerEvent: {}
+[3.439540] (z2mini_msgs) StdoutLine: {'line': b'[ 80%] Built target z2mini_msgs__rosidl_typesupport_introspection_cpp\n'}
+[3.507598] (-) TimerEvent: {}
+[3.586466] (z2mini_msgs) StdoutLine: {'line': b'[ 81%] Linking CXX shared library libz2mini_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[3.607737] (-) TimerEvent: {}
+[3.628494] (z2mini_msgs) StdoutLine: {'line': b'[ 82%] Linking CXX shared library libz2mini_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.649226] (z2mini_msgs) StdoutLine: {'line': b'[ 82%] Built target z2mini_msgs__rosidl_typesupport_fastrtps_c\n'}
+[3.694738] (z2mini_msgs) StdoutLine: {'line': b'[ 82%] Built target z2mini_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[3.707849] (-) TimerEvent: {}
+[3.715868] (z2mini_msgs) StdoutLine: {'line': b'[ 82%] Built target z2mini_msgs\n'}
+[3.740300] (z2mini_msgs) StdoutLine: {'line': b'[ 84%] Generating Python code for ROS interfaces\n'}
+[3.807973] (-) TimerEvent: {}
+[3.908143] (-) TimerEvent: {}
+[4.008333] (-) TimerEvent: {}
+[4.108532] (-) TimerEvent: {}
+[4.208744] (-) TimerEvent: {}
+[4.308890] (-) TimerEvent: {}
+[4.409099] (-) TimerEvent: {}
+[4.509238] (-) TimerEvent: {}
+[4.587249] (z2mini_msgs) StdoutLine: {'line': b'[ 84%] Built target z2mini_msgs__py\n'}
+[4.609260] (z2mini_msgs) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_py.dir/rosidl_generator_py/z2mini_msgs/srv/_set_palette_s.c.o\n'}
+[4.609433] (-) TimerEvent: {}
+[4.610568] (z2mini_msgs) StdoutLine: {'line': b'[ 86%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_py.dir/rosidl_generator_py/z2mini_msgs/msg/_gimbal_command_s.c.o\n'}
+[4.611543] (z2mini_msgs) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_py.dir/rosidl_generator_py/z2mini_msgs/srv/_step_angle_s.c.o\n'}
+[4.612055] (z2mini_msgs) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_py.dir/rosidl_generator_py/z2mini_msgs/msg/_gimbal_state_s.c.o\n'}
+[4.612102] (z2mini_msgs) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/z2mini_msgs__rosidl_generator_py.dir/rosidl_generator_py/z2mini_msgs/srv/_set_pip_mode_s.c.o\n'}
+[4.709562] (-) TimerEvent: {}
+[4.721467] (z2mini_msgs) StdoutLine: {'line': b'[ 92%] Linking C shared library libz2mini_msgs__rosidl_generator_py.so\n'}
+[4.764214] (z2mini_msgs) StdoutLine: {'line': b'[ 92%] Built target z2mini_msgs__rosidl_generator_py\n'}
+[4.785904] (z2mini_msgs) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/z2mini_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_c.c.o\n'}
+[4.787084] (z2mini_msgs) StdoutLine: {'line': b'[ 94%] Building C object CMakeFiles/z2mini_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[4.787954] (z2mini_msgs) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/z2mini_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[4.809670] (-) TimerEvent: {}
+[4.874235] (z2mini_msgs) StdoutLine: {'line': b'[ 97%] Linking C shared module rosidl_generator_py/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_c.so\n'}
+[4.876109] (z2mini_msgs) StdoutLine: {'line': b'[ 98%] Linking C shared module rosidl_generator_py/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[4.877147] (z2mini_msgs) StdoutLine: {'line': b'[100%] Linking C shared module rosidl_generator_py/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[4.899669] (z2mini_msgs) StdoutLine: {'line': b'[100%] Built target z2mini_msgs_s__rosidl_typesupport_c\n'}
+[4.902158] (z2mini_msgs) StdoutLine: {'line': b'[100%] Built target z2mini_msgs_s__rosidl_typesupport_introspection_c\n'}
+[4.907327] (z2mini_msgs) StdoutLine: {'line': b'[100%] Built target z2mini_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[4.909766] (-) TimerEvent: {}
+[4.915919] (z2mini_msgs) CommandEnded: {'returncode': 0}
+[4.916600] (z2mini_msgs) JobProgress: {'identifier': 'z2mini_msgs', 'progress': 'install'}
+[4.922777] (z2mini_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs'], 'cwd': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/intern', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-322_agent', 'USER': 'intern', 'SNAP_COMMON': '/var/snap/code/common', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/280/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}', 'FONTCONFIG_PATH': '/etc/fonts', 'GIT_EDITOR': 'true', 'GIO_MODULE_DIR': '/home/intern/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.322', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '573c524b9bdddf79baf6b985fb518362', 'HOME': '/home/intern', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'OLDPWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/intern/snap/code/280', 'GTK_PATH': '/snap/code/280/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-02a336aa-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/intern/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '3036', 'SYSTEMD_EXEC_PID': '3427', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '280', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7931', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'intern', 'SNAP_CONTEXT': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', 'JOURNAL_STREAM': '9:18099', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '69047191', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'intern', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/intern-Laptop:@/tmp/.ICE-unix/3381,unix/intern-Laptop:/tmp/.ICE-unix/3381', 'GTK_EXE_PREFIX': '/snap/code/280/usr', 'INVOCATION_ID': 'be4286a1890d49e097f4ba9d96abcd09', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/280/usr/share/code/resources/app/node-compile-cache', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/280', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_EFFORT': 'medium', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/280/usr/lib/locale', 'CLAUDE_PID': '9039', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'TMMS_WS_PATH': '/home/intern/Desktop/kumtim/all_ws/tmms_ws', 'SNAP_USER_COMMON': '/home/intern/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/intern/snap/code/280/.local/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '69', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SNAP_COOKIE': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/280/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': 'ebc9ba20-072e-4df9-a400-9bb1a640cf8c', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SNAP_NAME': 'code', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'VSCODE_NODE_COMPILE_CACHE_KIND': 'extension-host', 'CLAUDECODE': '1', 'GDK_PIXBUF_MODULE_FILE': '/home/intern/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs', 'VSCODE_CLI': '1', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/intern', 'VSCODE_CODE_CACHE_PATH': '/home/intern/.config/Code/CachedData/69047191fc427f2f92828279aae1d90d8eeda7ab', 'XDG_DATA_DIRS': '/home/intern/snap/code/280/.local/share:/home/intern/snap/code/280:/snap/code/280/usr/share:/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/intern/.vscode/extensions/anthropic.claude-code-2.1.322-linux-x64/resources/native-binary/claude', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/280', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/9039.sock', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '8037'}), 'shell': False}
+[4.928196] (z2mini_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.928679] (z2mini_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.928798] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/ament_index/resource_index/rosidl_interfaces/z2mini_msgs\n'}
+[4.928916] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalCommand.json\n'}
+[4.929070] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalState.json\n'}
+[4.929341] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPipMode.json\n'}
+[4.929488] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/StepAngle.json\n'}
+[4.929613] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPalette.json\n'}
+[4.937976] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__functions.h\n'}
+[4.938842] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__struct.h\n'}
+[4.938985] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__type_support.h\n'}
+[4.939127] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__functions.h\n'}
+[4.939249] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__struct.h\n'}
+[4.939378] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__type_support.h\n'}
+[4.939499] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/gimbal_command.h\n'}
+[4.939617] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/gimbal_state.h\n'}
+[4.939733] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[4.939847] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__functions.h\n'}
+[4.947399] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__struct.h\n'}
+[4.956876] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__type_support.h\n'}
+[4.966445] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__functions.h\n'}
+[4.966770] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__struct.h\n'}
+[4.967351] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__type_support.h\n'}
+[4.967489] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__functions.h\n'}
+[4.967584] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__struct.h\n'}
+[4.967667] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__type_support.h\n'}
+[4.967763] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/set_palette.h\n'}
+[4.978201] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/set_pip_mode.h\n'}
+[4.978734] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/step_angle.h\n'}
+[4.978822] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/library_path.sh\n'}
+[4.978885] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/library_path.dsv\n'}
+[4.979268] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_c.h\n'}
+[4.979377] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__rosidl_typesupport_fastrtps_c.h\n'}
+[4.979480] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[4.979574] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__rosidl_typesupport_fastrtps_c.h\n'}
+[4.991380] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[4.991936] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__rosidl_typesupport_fastrtps_c.h\n'}
+[4.992289] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__rosidl_typesupport_introspection_c.h\n'}
+[4.992459] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__rosidl_typesupport_introspection_c.h\n'}
+[4.992616] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.992761] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__rosidl_typesupport_introspection_c.h\n'}
+[5.001670] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__rosidl_typesupport_introspection_c.h\n'}
+[5.001786] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__rosidl_typesupport_introspection_c.h\n'}
+[5.002224] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__builder.hpp\n'}
+[5.002306] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__struct.hpp\n'}
+[5.002379] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__traits.hpp\n'}
+[5.002455] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__type_support.hpp\n'}
+[5.002531] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__builder.hpp\n'}
+[5.002653] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__struct.hpp\n'}
+[5.002803] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__traits.hpp\n'}
+[5.002878] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__type_support.hpp\n'}
+[5.002942] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/gimbal_command.hpp\n'}
+[5.003013] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/gimbal_state.hpp\n'}
+[5.003075] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[5.003113] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__builder.hpp\n'}
+[5.009548] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__struct.hpp\n'}
+[5.009843] (-) TimerEvent: {}
+[5.016036] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__traits.hpp\n'}
+[5.023836] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__type_support.hpp\n'}
+[5.031304] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__builder.hpp\n'}
+[5.031462] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__struct.hpp\n'}
+[5.031535] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__traits.hpp\n'}
+[5.031597] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__type_support.hpp\n'}
+[5.031663] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__builder.hpp\n'}
+[5.031731] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__struct.hpp\n'}
+[5.031805] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__traits.hpp\n'}
+[5.031880] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__type_support.hpp\n'}
+[5.031943] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/set_palette.hpp\n'}
+[5.040693] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/set_pip_mode.hpp\n'}
+[5.040872] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/step_angle.hpp\n'}
+[5.041545] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.041724] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.041872] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[5.041984] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.049172] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.049313] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.049583] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.049649] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/msg/detail/gimbal_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.049709] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_palette__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.056111] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/set_pip_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.056257] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/include/z2mini_msgs/z2mini_msgs/srv/detail/step_angle__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.056303] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/pythonpath.sh\n'}
+[5.056368] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/pythonpath.dsv\n'}
+[5.056579] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs-0.1.0-py3.12.egg-info/PKG-INFO\n'}
+[5.056659] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs-0.1.0-py3.12.egg-info/SOURCES.txt\n'}
+[5.056732] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs-0.1.0-py3.12.egg-info/dependency_links.txt\n'}
+[5.056805] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs-0.1.0-py3.12.egg-info/top_level.txt\n'}
+[5.057465] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/__init__.py\n'}
+[5.057623] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[5.057744] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[5.057908] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/_z2mini_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[5.057981] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/__init__.py\n'}
+[5.058042] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_command.py\n'}
+[5.058102] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_command_s.c\n'}
+[5.058159] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_state.py\n'}
+[5.058198] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_state_s.c\n'}
+[5.058236] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/__init__.py\n'}
+[5.058274] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_palette.py\n'}
+[5.065134] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_palette_s.c\n'}
+[5.073341] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_pip_mode.py\n'}
+[5.073690] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_pip_mode_s.c\n'}
+[5.073880] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_step_angle.py\n'}
+[5.074044] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_step_angle_s.c\n'}
+[5.074173] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_c.so\n'}
+[5.074302] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[5.074428] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[5.074800] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[5.075101] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[5.075469] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_c.so\n'}
+[5.075974] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/Cargo.toml\n'}
+[5.076124] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/build.rs\n'}
+[5.076290] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/src/lib.rs\n'}
+[5.076409] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/src/msg.rs\n'}
+[5.076552] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/src/msg/rmw.rs\n'}
+[5.076685] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/src/srv.rs\n'}
+[5.076818] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/rust/src/srv/rmw.rs\n'}
+[5.077070] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalCommand.idl\n'}
+[5.077277] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalState.idl\n'}
+[5.077473] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPipMode.idl\n'}
+[5.077663] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/StepAngle.idl\n'}
+[5.077809] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPalette.idl\n'}
+[5.088454] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalCommand.msg\n'}
+[5.088686] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/msg/GimbalState.msg\n'}
+[5.088751] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPipMode.srv\n'}
+[5.088844] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/StepAngle.srv\n'}
+[5.088947] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/srv/SetPalette.srv\n'}
+[5.096459] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/ament_index/resource_index/package_run_dependencies/z2mini_msgs\n'}
+[5.096562] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/ament_index/resource_index/parent_prefix_path/z2mini_msgs\n'}
+[5.096695] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/ament_prefix_path.sh\n'}
+[5.096869] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/ament_prefix_path.dsv\n'}
+[5.097044] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/path.sh\n'}
+[5.097207] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/environment/path.dsv\n'}
+[5.097373] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/local_setup.bash\n'}
+[5.097554] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/local_setup.sh\n'}
+[5.097735] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/local_setup.zsh\n'}
+[5.097913] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/local_setup.dsv\n'}
+[5.098051] (z2mini_msgs) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/package.dsv\n'}
+[5.106073] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/ament_index/resource_index/packages/z2mini_msgs\n'}
+[5.106296] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[5.106431] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.106553] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.106661] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.106762] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.106857] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[5.106957] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[5.107067] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[5.107139] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgsConfig.cmake\n'}
+[5.107218] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgsConfig-version.cmake\n'}
+[5.107283] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/package.xml\n'}
+[5.107350] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_generator_c.so\n'}
+[5.107595] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_generator_c.so" to ""\n'}
+[5.107704] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[5.107924] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[5.108102] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_introspection_c.so\n'}
+[5.108376] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[5.108459] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_c.so\n'}
+[5.108675] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_c.so" to ""\n'}
+[5.108782] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.109218] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[5.109318] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[5.109753] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[5.109824] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_cpp.so\n'}
+[5.109873] (-) TimerEvent: {}
+[5.110181] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[5.154380] (z2mini_msgs) StdoutLine: {'line': b"Listing '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs'...\n"}
+[5.154523] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/__init__.py'...\n"}
+[5.154574] (z2mini_msgs) StdoutLine: {'line': b"Listing '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg'...\n"}
+[5.154619] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/__init__.py'...\n"}
+[5.154661] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_command.py'...\n"}
+[5.154701] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/msg/_gimbal_state.py'...\n"}
+[5.154742] (z2mini_msgs) StdoutLine: {'line': b"Listing '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv'...\n"}
+[5.154781] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/__init__.py'...\n"}
+[5.154818] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_palette.py'...\n"}
+[5.154855] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_set_pip_mode.py'...\n"}
+[5.154893] (z2mini_msgs) StdoutLine: {'line': b"Compiling '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages/z2mini_msgs/srv/_step_angle.py'...\n"}
+[5.158776] (z2mini_msgs) StdoutLine: {'line': b'-- Installing: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_generator_py.so\n'}
+[5.159109] (z2mini_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/libz2mini_msgs__rosidl_generator_py.so" to ""\n'}
+[5.159290] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_generator_cExport.cmake\n'}
+[5.159514] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[5.159625] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[5.159738] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[5.159800] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[5.159863] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[5.159909] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_cExport.cmake\n'}
+[5.159982] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[5.160027] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_generator_cppExport.cmake\n'}
+[5.160067] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[5.160124] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[5.160164] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[5.160221] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[5.160259] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[5.160300] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/z2mini_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[5.160337] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_generator_pyExport.cmake\n'}
+[5.160374] (z2mini_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake/export_z2mini_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[5.161651] (z2mini_msgs) CommandEnded: {'returncode': 0}
+[5.175030] (z2mini_msgs) JobEnded: {'identifier': 'z2mini_msgs', 'rc': 0}
+[5.175569] (z2mini_gimbal) JobStarted: {'identifier': 'z2mini_gimbal'}
+[5.182411] (z2mini_gimbal) JobProgress: {'identifier': 'z2mini_gimbal', 'progress': 'cmake'}
+[5.183148] (z2mini_gimbal) JobProgress: {'identifier': 'z2mini_gimbal', 'progress': 'build'}
+[5.183476] (z2mini_gimbal) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', '--', '-j20', '-l20'], 'cwd': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/intern', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-322_agent', 'USER': 'intern', 'SNAP_COMMON': '/var/snap/code/common', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/280/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}', 'FONTCONFIG_PATH': '/etc/fonts', 'GIT_EDITOR': 'true', 'GIO_MODULE_DIR': '/home/intern/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.322', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '573c524b9bdddf79baf6b985fb518362', 'HOME': '/home/intern', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'OLDPWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/intern/snap/code/280', 'GTK_PATH': '/snap/code/280/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-02a336aa-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/intern/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '3036', 'SYSTEMD_EXEC_PID': '3427', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '280', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7931', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'intern', 'SNAP_CONTEXT': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', 'JOURNAL_STREAM': '9:18099', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '69047191', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'intern', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/intern-Laptop:@/tmp/.ICE-unix/3381,unix/intern-Laptop:/tmp/.ICE-unix/3381', 'GTK_EXE_PREFIX': '/snap/code/280/usr', 'INVOCATION_ID': 'be4286a1890d49e097f4ba9d96abcd09', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/280/usr/share/code/resources/app/node-compile-cache', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/280', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_EFFORT': 'medium', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/280/usr/lib/locale', 'CLAUDE_PID': '9039', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'TMMS_WS_PATH': '/home/intern/Desktop/kumtim/all_ws/tmms_ws', 'SNAP_USER_COMMON': '/home/intern/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/intern/snap/code/280/.local/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '69', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy', 'SNAP_COOKIE': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/280/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': 'ebc9ba20-072e-4df9-a400-9bb1a640cf8c', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SNAP_NAME': 'code', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'VSCODE_NODE_COMPILE_CACHE_KIND': 'extension-host', 'CLAUDECODE': '1', 'GDK_PIXBUF_MODULE_FILE': '/home/intern/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'VSCODE_CLI': '1', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/intern', 'VSCODE_CODE_CACHE_PATH': '/home/intern/.config/Code/CachedData/69047191fc427f2f92828279aae1d90d8eeda7ab', 'XDG_DATA_DIRS': '/home/intern/snap/code/280/.local/share:/home/intern/snap/code/280:/snap/code/280/usr/share:/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/intern/.vscode/extensions/anthropic.claude-code-2.1.322-linux-x64/resources/native-binary/claude', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/280', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/9039.sock', 'CMAKE_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '8037'}), 'shell': False}
+[5.205307] (z2mini_gimbal) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[5.209986] (-) TimerEvent: {}
+[5.310124] (-) TimerEvent: {}
+[5.387662] (z2mini_gimbal) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.393320] (z2mini_gimbal) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[5.410198] (-) TimerEvent: {}
+[5.413777] (z2mini_gimbal) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[5.420253] (z2mini_gimbal) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[5.428628] (z2mini_gimbal) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.438350] (z2mini_gimbal) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.484593] (z2mini_gimbal) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[5.485587] (z2mini_gimbal) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)\n'}
+[5.502969] (z2mini_gimbal) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[5.510271] (-) TimerEvent: {}
+[5.552103] (z2mini_gimbal) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[5.594136] (z2mini_gimbal) StdoutLine: {'line': b'-- Found std_srvs: 5.3.8 (/opt/ros/jazzy/share/std_srvs/cmake)\n'}
+[5.606164] (z2mini_gimbal) StdoutLine: {'line': b'-- Found z2mini_msgs: 0.1.0 (/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake)\n'}
+[5.610344] (-) TimerEvent: {}
+[5.627364] (z2mini_gimbal) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)\n'}
+[5.627642] (z2mini_gimbal) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.628292] (z2mini_gimbal) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[5.699463] (z2mini_gimbal) StdoutLine: {'line': b'-- Configuring done (0.5s)\n'}
+[5.710471] (-) TimerEvent: {}
+[5.715310] (z2mini_gimbal) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[5.720068] (z2mini_gimbal) StdoutLine: {'line': b'-- Build files have been written to: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal\n'}
+[5.757094] (z2mini_gimbal) StdoutLine: {'line': b'[ 20%] Built target gtest\n'}
+[5.761374] (z2mini_gimbal) StdoutLine: {'line': b'[ 40%] Built target gtest_main\n'}
+[5.763758] (z2mini_gimbal) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/gimbal_node.dir/src/gimbal_node.cpp.o\n'}
+[5.765084] (z2mini_gimbal) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/video_node.dir/src/video_node.cpp.o\n'}
+[5.785074] (z2mini_gimbal) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/test_protocol.dir/test/test_protocol.cpp.o\n'}
+[5.810610] (-) TimerEvent: {}
+[5.910779] (-) TimerEvent: {}
+[6.010980] (-) TimerEvent: {}
+[6.111204] (-) TimerEvent: {}
+[6.211418] (-) TimerEvent: {}
+[6.311622] (-) TimerEvent: {}
+[6.411911] (-) TimerEvent: {}
+[6.512182] (-) TimerEvent: {}
+[6.612380] (-) TimerEvent: {}
+[6.712652] (-) TimerEvent: {}
+[6.736748] (z2mini_gimbal) StdoutLine: {'line': b'[ 80%] Linking CXX executable test_protocol\n'}
+[6.812819] (-) TimerEvent: {}
+[6.846413] (z2mini_gimbal) StdoutLine: {'line': b'[ 80%] Built target test_protocol\n'}
+[6.913063] (-) TimerEvent: {}
+[7.013262] (-) TimerEvent: {}
+[7.113460] (-) TimerEvent: {}
+[7.213710] (-) TimerEvent: {}
+[7.314028] (-) TimerEvent: {}
+[7.414260] (-) TimerEvent: {}
+[7.514457] (-) TimerEvent: {}
+[7.614755] (-) TimerEvent: {}
+[7.715101] (-) TimerEvent: {}
+[7.815349] (-) TimerEvent: {}
+[7.915542] (-) TimerEvent: {}
+[8.015774] (-) TimerEvent: {}
+[8.116073] (-) TimerEvent: {}
+[8.216269] (-) TimerEvent: {}
+[8.316512] (-) TimerEvent: {}
+[8.416704] (-) TimerEvent: {}
+[8.516911] (-) TimerEvent: {}
+[8.617091] (-) TimerEvent: {}
+[8.717326] (-) TimerEvent: {}
+[8.817523] (-) TimerEvent: {}
+[8.917771] (-) TimerEvent: {}
+[9.018147] (-) TimerEvent: {}
+[9.118355] (-) TimerEvent: {}
+[9.218598] (-) TimerEvent: {}
+[9.318931] (-) TimerEvent: {}
+[9.419216] (-) TimerEvent: {}
+[9.519431] (-) TimerEvent: {}
+[9.619745] (-) TimerEvent: {}
+[9.719946] (-) TimerEvent: {}
+[9.820175] (-) TimerEvent: {}
+[9.920346] (-) TimerEvent: {}
+[10.020511] (-) TimerEvent: {}
+[10.120702] (-) TimerEvent: {}
+[10.220871] (-) TimerEvent: {}
+[10.321076] (-) TimerEvent: {}
+[10.421239] (-) TimerEvent: {}
+[10.521408] (-) TimerEvent: {}
+[10.621642] (-) TimerEvent: {}
+[10.721850] (-) TimerEvent: {}
+[10.822155] (-) TimerEvent: {}
+[10.922323] (-) TimerEvent: {}
+[11.022541] (-) TimerEvent: {}
+[11.122842] (-) TimerEvent: {}
+[11.223142] (-) TimerEvent: {}
+[11.323382] (-) TimerEvent: {}
+[11.423629] (-) TimerEvent: {}
+[11.523968] (-) TimerEvent: {}
+[11.592611] (z2mini_gimbal) StdoutLine: {'line': b'[ 90%] Linking CXX executable video_node\n'}
+[11.624199] (-) TimerEvent: {}
+[11.724430] (-) TimerEvent: {}
+[11.824665] (-) TimerEvent: {}
+[11.924895] (-) TimerEvent: {}
+[12.025072] (-) TimerEvent: {}
+[12.061976] (z2mini_gimbal) StdoutLine: {'line': b'[ 90%] Built target video_node\n'}
+[12.125159] (-) TimerEvent: {}
+[12.225314] (-) TimerEvent: {}
+[12.325520] (-) TimerEvent: {}
+[12.425675] (-) TimerEvent: {}
+[12.525942] (-) TimerEvent: {}
+[12.626144] (-) TimerEvent: {}
+[12.726344] (-) TimerEvent: {}
+[12.826586] (-) TimerEvent: {}
+[12.926917] (-) TimerEvent: {}
+[13.027213] (-) TimerEvent: {}
+[13.127401] (-) TimerEvent: {}
+[13.227590] (-) TimerEvent: {}
+[13.328069] (-) TimerEvent: {}
+[13.428242] (-) TimerEvent: {}
+[13.528475] (-) TimerEvent: {}
+[13.628672] (-) TimerEvent: {}
+[13.728871] (-) TimerEvent: {}
+[13.829155] (-) TimerEvent: {}
+[13.929308] (-) TimerEvent: {}
+[14.029496] (-) TimerEvent: {}
+[14.129755] (-) TimerEvent: {}
+[14.230048] (-) TimerEvent: {}
+[14.330211] (-) TimerEvent: {}
+[14.430428] (-) TimerEvent: {}
+[14.530584] (-) TimerEvent: {}
+[14.630864] (-) TimerEvent: {}
+[14.731199] (-) TimerEvent: {}
+[14.831360] (-) TimerEvent: {}
+[14.931557] (-) TimerEvent: {}
+[15.031769] (-) TimerEvent: {}
+[15.131977] (-) TimerEvent: {}
+[15.232166] (-) TimerEvent: {}
+[15.271379] (z2mini_gimbal) StdoutLine: {'line': b'[100%] Linking CXX executable gimbal_node\n'}
+[15.332315] (-) TimerEvent: {}
+[15.432509] (-) TimerEvent: {}
+[15.532713] (-) TimerEvent: {}
+[15.631776] (z2mini_gimbal) StdoutLine: {'line': b'[100%] Built target gimbal_node\n'}
+[15.632843] (-) TimerEvent: {}
+[15.639245] (z2mini_gimbal) CommandEnded: {'returncode': 0}
+[15.639959] (z2mini_gimbal) JobProgress: {'identifier': 'z2mini_gimbal', 'progress': 'install'}
+[15.639995] (z2mini_gimbal) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal'], 'cwd': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/intern', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'AI_AGENT': 'claude-code_2-1-322_agent', 'USER': 'intern', 'SNAP_COMMON': '/var/snap/code/common', 'CLAUDE_CODE_ENTRYPOINT': 'claude-vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/280/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{},"regionalLocale":"en-us"}', 'FONTCONFIG_PATH': '/etc/fonts', 'GIT_EDITOR': 'true', 'GIO_MODULE_DIR': '/home/intern/snap/code/common/.cache/gio-modules', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CLAUDE_AGENT_SDK_VERSION': '0.3.322', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'SNAP_UID': '1000', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '573c524b9bdddf79baf6b985fb518362', 'HOME': '/home/intern', 'CHROME_DESKTOP': 'code_code.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'SNAP_APP_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'OLDPWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal', 'DESKTOP_SESSION': 'ubuntu', 'SNAP_USER_DATA': '/home/intern/snap/code/280', 'GTK_PATH': '/snap/code/280/usr/lib/x86_64-linux-gnu/gtk-3.0', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-02a336aa-1.14-main.sock', 'GTK_IM_MODULE_FILE': '/home/intern/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'MANAGERPID': '3036', 'SYSTEMD_EXEC_PID': '3427', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '280', 'SNAP_APP_COMMON_ID': 'code.desktop', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7931', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'intern', 'SNAP_CONTEXT': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', 'JOURNAL_STREAM': '9:18099', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLAUDE_CODE_QUESTION_PREVIEW_FORMAT': 'markdown', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '69047191', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'intern', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'SNAP_INSTANCE_NAME': 'code', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/home/intern/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/intern-Laptop:@/tmp/.ICE-unix/3381,unix/intern-Laptop:/tmp/.ICE-unix/3381', 'GTK_EXE_PREFIX': '/snap/code/280/usr', 'INVOCATION_ID': 'be4286a1890d49e097f4ba9d96abcd09', 'VSCODE_NODE_COMPILE_CACHE_ROOT': '/snap/code/280/usr/share/code/resources/app/node-compile-cache', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'SNAP_DATA': '/var/snap/code/280', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_EFFORT': 'medium', 'DISPLAY': ':1', 'LOCPATH': '/snap/code/280/usr/lib/locale', 'CLAUDE_PID': '9039', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'TMMS_WS_PATH': '/home/intern/Desktop/kumtim/all_ws/tmms_ws', 'SNAP_USER_COMMON': '/home/intern/snap/code/common', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/intern/snap/code/280/.local/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '69', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy', 'SNAP_COOKIE': 'xH95CqVFP6tkzfRFvy3VJZvViYcZo4nOftjH2TNYKfFJRXYhA6_n', 'SHELL': '/bin/bash', 'GDK_PIXBUF_MODULEDIR': '/snap/code/280/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': 'ebc9ba20-072e-4df9-a400-9bb1a640cf8c', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SNAP_NAME': 'code', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'VSCODE_NODE_COMPILE_CACHE_KIND': 'extension-host', 'CLAUDECODE': '1', 'GDK_PIXBUF_MODULE_FILE': '/home/intern/snap/code/common/.cache/gdk-pixbuf-loaders.cache', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SNAP_LAUNCHER_ARCH_TRIPLET': 'x86_64-linux-gnu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal', 'VSCODE_CLI': '1', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'SNAP_REAL_HOME': '/home/intern', 'VSCODE_CODE_CACHE_PATH': '/home/intern/.config/Code/CachedData/69047191fc427f2f92828279aae1d90d8eeda7ab', 'XDG_DATA_DIRS': '/home/intern/snap/code/280/.local/share:/home/intern/snap/code/280:/snap/code/280/usr/share:/usr/share/ubuntu:/usr/share/gnome:/home/intern/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/intern/.vscode/extensions/anthropic.claude-code-2.1.322-linux-x64/resources/native-binary/claude', 'SNAP_EUID': '1000', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'SNAP': '/snap/code/280', 'CLAUDE_CODE_ENABLE_TASKS': '0', 'COLCON': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'SNAP_APP_NAME': 'code', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/9039.sock', 'CMAKE_PREFIX_PATH': '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '8037'}), 'shell': False}
+[15.646718] (z2mini_gimbal) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.646969] (z2mini_gimbal) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[15.647194] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/gimbal_node\n'}
+[15.647306] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/video_node\n'}
+[15.647571] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/gcu_protocol.hpp\n'}
+[15.647638] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/udp_link.hpp\n'}
+[15.647843] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/config/params.yaml\n'}
+[15.647997] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/launch/z2mini.launch.py\n'}
+[15.648082] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/launch/z2mini_ui.launch.py\n'}
+[15.648206] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/package_run_dependencies/z2mini_gimbal\n'}
+[15.648507] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/parent_prefix_path/z2mini_gimbal\n'}
+[15.648608] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.sh\n'}
+[15.648703] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.dsv\n'}
+[15.648795] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.sh\n'}
+[15.648887] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.dsv\n'}
+[15.648980] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.bash\n'}
+[15.649085] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.sh\n'}
+[15.649191] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.zsh\n'}
+[15.649271] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.dsv\n'}
+[15.649339] (z2mini_gimbal) StdoutLine: {'line': b'-- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.dsv\n'}
+[15.658881] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/packages/z2mini_gimbal\n'}
+[15.659115] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig.cmake\n'}
+[15.659197] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig-version.cmake\n'}
+[15.659406] (z2mini_gimbal) StdoutLine: {'line': b'-- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.xml\n'}
+[15.660802] (z2mini_gimbal) CommandEnded: {'returncode': 0}
+[15.670455] (z2mini_gimbal) JobEnded: {'identifier': 'z2mini_gimbal', 'rc': 0}
+[15.670843] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+rclcpp;sensor_msgs;std_msgs;std_srvs;z2mini_msgs;libopencv-dev;gstreamer1.0-libav;rosbridge_server;gstreamer1.0-plugins-good;gstreamer1.0-plugins-bad;ament_cmake_gtest;ament_lint_auto

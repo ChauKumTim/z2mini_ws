@@ -1,0 +1,57 @@
+[0.009s] Invoking command in '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal': AMENT_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal -- -j20 -l20
+[0.041s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.230s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.235s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.256s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.264s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.272s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.282s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.342s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.343s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.384s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.464s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.521s] -- Found std_srvs: 5.3.8 (/opt/ros/jazzy/share/std_srvs/cmake)
+[0.540s] -- Found z2mini_msgs: 0.1.0 (/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/share/z2mini_msgs/cmake)
+[0.574s] -- Found OpenCV: /usr (found version "4.6.0") found components: core videoio imgproc imgcodecs 
+[0.578s] -- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[0.578s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.579s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.659s] -- Configuring done (0.6s)
+[0.679s] -- Generating done (0.0s)
+[0.684s] -- Build files have been written to: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal
+[0.718s] [ 20%] Built target gtest_main
+[0.719s] [ 40%] Built target gtest
+[0.733s] [ 50%] Building CXX object CMakeFiles/gimbal_node.dir/src/gimbal_node.cpp.o
+[0.735s] [ 60%] Building CXX object CMakeFiles/video_node.dir/src/video_node.cpp.o
+[0.741s] [ 80%] Built target test_protocol
+[6.556s] [ 90%] Linking CXX executable video_node
+[7.133s] [ 90%] Built target video_node
+[9.974s] [100%] Linking CXX executable gimbal_node
+[10.343s] [100%] Built target gimbal_node
+[10.351s] Invoked command in '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal' returned '0': AMENT_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal -- -j20 -l20
+[10.352s] Invoking command in '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal': AMENT_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal
+[10.357s] -- Install configuration: ""
+[10.357s] -- Execute custom install script
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/gimbal_node
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/lib/z2mini_gimbal/video_node
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/gcu_protocol.hpp
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/include/z2mini_gimbal/udp_link.hpp
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/config/params.yaml
+[10.358s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/launch/z2mini.launch.py
+[10.359s] -- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/launch/z2mini_ui.launch.py
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/package_run_dependencies/z2mini_gimbal
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/parent_prefix_path/z2mini_gimbal
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.sh
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/ament_prefix_path.dsv
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.sh
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/environment/path.dsv
+[10.365s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.bash
+[10.366s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.sh
+[10.366s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.zsh
+[10.366s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/local_setup.dsv
+[10.366s] -- Symlinking: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.dsv
+[10.373s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/ament_index/resource_index/packages/z2mini_gimbal
+[10.373s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig.cmake
+[10.373s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/cmake/z2mini_gimbalConfig-version.cmake
+[10.373s] -- Up-to-date symlink: /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_gimbal/share/z2mini_gimbal/package.xml
+[10.374s] Invoked command in '/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal' returned '0': AMENT_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/z2mini_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_gimbal

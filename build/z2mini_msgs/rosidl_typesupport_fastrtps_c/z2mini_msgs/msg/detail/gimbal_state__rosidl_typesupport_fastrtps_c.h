@@ -1,0 +1,65 @@
+// generated from rosidl_typesupport_fastrtps_c/resource/idl__rosidl_typesupport_fastrtps_c.h.em
+// with input from z2mini_msgs:msg/GimbalState.idl
+// generated code does not contain a copyright notice
+#ifndef Z2MINI_MSGS__MSG__DETAIL__GIMBAL_STATE__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+#define Z2MINI_MSGS__MSG__DETAIL__GIMBAL_STATE__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+
+
+#include <stddef.h>
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "z2mini_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+#include "z2mini_msgs/msg/detail/gimbal_state__struct.h"
+#include "fastcdr/Cdr.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+bool cdr_serialize_z2mini_msgs__msg__GimbalState(
+  const z2mini_msgs__msg__GimbalState * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+bool cdr_deserialize_z2mini_msgs__msg__GimbalState(
+  eprosima::fastcdr::Cdr &,
+  z2mini_msgs__msg__GimbalState * ros_message);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+size_t get_serialized_size_z2mini_msgs__msg__GimbalState(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+size_t max_serialized_size_z2mini_msgs__msg__GimbalState(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+bool cdr_serialize_key_z2mini_msgs__msg__GimbalState(
+  const z2mini_msgs__msg__GimbalState * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+size_t get_serialized_size_key_z2mini_msgs__msg__GimbalState(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+size_t max_serialized_size_key_z2mini_msgs__msg__GimbalState(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_z2mini_msgs
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, z2mini_msgs, msg, GimbalState)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // Z2MINI_MSGS__MSG__DETAIL__GIMBAL_STATE__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_

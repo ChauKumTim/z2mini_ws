@@ -1,0 +1,1 @@
+/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/rosidl_typesupport_introspection_c/z2mini_msgs/msg/detail/gimbal_state__rosidl_typesupport_introspection_c.h
