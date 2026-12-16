@@ -88,6 +88,22 @@ Open <http://localhost:5173>, or `http://<this-pc-ip>:5173` from another compute
 Neither the UI nor rosbridge is set up with a login here, so anyone who can reach these ports can
 move the gimbal. Use a trusted network.
 
+### Change the thermal palette
+
+With `z2mini_ui.launch.py` running, press PALETTE in the web UI, or choose one by name:
+
+```bash
+ros2 param set /video_node thermal_colormap rainbow
+```
+
+Available palettes: `iron` (default), `inferno`, `jet`, `white_hot`, `black_hot`, `rainbow`,
+`arctic`, `lava`, `red_hot`, `green_hot`.
+
+This colours the separate thermal view (`/z2_thermal_cam/compressed`) only. The raw video and the
+small thermal inset in the RGB view stay white-to-black. See
+[Thermal palettes](src/z2mini_gimbal/README.md#thermal-palettes) for viewing it in rqt, keeping a
+palette after a restart, and adding your own.
+
 ## Test
 
 The protocol tests run without a pod:

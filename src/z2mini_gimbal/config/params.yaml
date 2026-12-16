@@ -43,7 +43,8 @@ video_node:
     jpeg_quality: 80
     compressed_max_fps: 15.0
     rgb_compressed_width: 1280      # 0 = full 1920
-    thermal_colormap: "iron"        # iron | inferno | jet | white_hot | black_hot | pod (= pod's own colours)
+    thermal_colormap: "iron"        # iron | inferno | jet | white_hot | black_hot | rainbow | arctic
+                                    # | lava | red_hot | green_hot | pod (= as sent by the pod)
     thermal_invert: false           # set true if hot shows up as cold
     reconnect_s: 2.0
     pipeline: >-

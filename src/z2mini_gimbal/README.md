@@ -207,7 +207,60 @@ Checks:
 - If a warm hand shows up as cold, set `thermal_invert: true`.
 - `ros2 topic hz /z2_rgb_cam/compressed` should show about 15 Hz (`compressed_max_fps`).
 
+## Thermal palettes
+
+`video_node` colours the thermal image in software, using the greyscale image from the pod.
+
+| `thermal_colormap` | Colours, cold → hot |
+|---|---|
+| `iron` (default) | dark blue → purple → orange → yellow → white |
+| `inferno` | black → purple → orange → pale yellow |
+| `jet` | dark blue → cyan → yellow → dark red |
+| `white_hot` | black → white |
+| `black_hot` | white → black |
+| `rainbow` | blue → cyan → green → yellow → red |
+| `arctic` | dark blue → light blue → grey → orange → pale yellow |
+| `lava` | black → dark red → orange → white |
+| `red_hot` | black → light grey, with only the hottest areas in red |
+| `green_hot` | black → green → pale green |
+| `pod` | no software colour: the image as the pod sends it |
+
+**Where the palette applies:** only on `/z2_thermal_cam/compressed`, which the web UI shows in its
+thermal pane. The raw stream (`/z2_camera/image_raw`) and the thermal inset inside the RGB view
+come straight from the pod, so they stay white-to-black whichever palette you choose.
+
+### Change the palette
+
+1. Start the split thermal stream (add `rosbridge:=false` if you don't need the web UI):
+   ```bash
+   ros2 launch z2mini_gimbal z2mini_ui.launch.py
+   ```
+2. In a second sourced terminal, choose a palette. It changes immediately, with no restart:
+   ```bash
+   ros2 param set /video_node thermal_colormap rainbow     # a specific palette
+   ros2 service call /z2_thermal_cam/cycle_palette std_srvs/srv/Trigger     # the next one
+   ```
+   The PALETTE button in the web UI also selects the next one.
+3. View the result in the web UI's thermal pane, or in rqt:
+   ```bash
+   sudo apt install ros-jazzy-compressed-image-transport     # once
+   ros2 run rqt_image_view rqt_image_view      # pick /z2_thermal_cam/compressed
+   ```
+
+To keep a palette after a restart, set `thermal_colormap` in `config/params.yaml`. If warm objects
+show up as cold, set `thermal_invert: true`.
+
+### Add a palette
+
+1. Add its name and colour stops (position 0–1, then R, G, B) to `kPalettes` in
+   `src/video_node.cpp`, and increase the array size.
+2. Add the same stops to `app/z2mini_ui/src/lib/thermalPalette.js`, so the colour bar matches.
+3. Rebuild with `colcon build --symlink-install` and restart the launch.
+
 ## Pod palette discovery (bench)
+
+**Not working at the moment.** Use the software palettes above. These steps are kept for further
+bench testing.
 
 The pod has its own thermal palette command (0x2A, values 1–10). The protocol PDF doesn't say
 which number is which palette. Unlike the software palettes, it colours the thermal image inside
@@ -248,8 +301,8 @@ To go back to software colours: `ros2 param set /video_node thermal_colormap iro
 | `/z2_rgb_cam/compressed` | `sensor_msgs/CompressedImage` | out, JPEG, with `split_pip` + `publish_compressed` |
 | `/z2_thermal_cam/compressed` | `sensor_msgs/CompressedImage` | out, JPEG, the thermal inset crop with a false-colour palette |
 | `/z2_thermal_cam/palette` | `std_msgs/String` | out, latched: current palette name |
-| `/z2_thermal_cam/cycle_palette` | `std_srvs/Trigger` | next palette (iron → inferno → jet → white_hot → black_hot) |
-| `gimbal/set_palette` | `z2mini_msgs/SetPalette` | pod's own thermal palette, 0x2A (0 = next, 1..10) |
+| `/z2_thermal_cam/cycle_palette` | `std_srvs/Trigger` | next palette, in the order listed under [Thermal palettes](#thermal-palettes) |
+| `gimbal/set_palette` | `z2mini_msgs/SetPalette` | pod's own thermal palette, 0x2A (0 = next, 1..10); not working at the moment |
 | `gimbal/step_angle` | `z2mini_msgs/StepAngle` | angle-mode step in degrees (+pitch up, +yaw right); steps add up, recentre resets to 0, 0 |
 | `gimbal/recentre` | `std_srvs/Trigger` | 0x03 neutral |
 | `gimbal/photo` | `std_srvs/Trigger` | 0x20 |
