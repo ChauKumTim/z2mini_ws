@@ -1,6 +1,6 @@
 // Colour stops of the thermal palettes, 0 = coldest, 1 = hottest.
-// Keep in sync with kPalettes in src/z2mini_gimbal/src/video_node.cpp (same stops -> the bar
-// matches the image exactly).
+// Keep in sync with kPalettes in src/z2mini_gimbal/include/z2mini_gimbal/thermal_palette.hpp
+// (same stops -> the bar matches the image exactly). tools/check_palettes.py compares the two.
 export const PALETTES = {
   iron: [[0.00, 10, 0, 48], [0.12, 26, 10, 92], [0.30, 90, 12, 158], [0.50, 192, 24, 122],
     [0.66, 232, 69, 42], [0.80, 248, 143, 10], [0.92, 253, 224, 71], [1.00, 255, 255, 255]],

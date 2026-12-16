@@ -8,9 +8,11 @@ Protocol V2.0.6. Tested on ROS 2 Jazzy / Ubuntu 24.04 (x86_64).
 | Layer | File | Notes |
 |---|---|---|
 | Protocol | `include/z2mini_gimbal/gcu_protocol.hpp` | Header-only, no ROS. Byte-by-byte packing, CRC-16 (poly 0x1021, high byte first). |
-| Transport | `include/z2mini_gimbal/udp_link.hpp` | `UdpLink` (local 2338 → pod 2337) and `TcpLink` (pod 2332, reconnects, re-frames the stream). Non-blocking. |
-| Gimbal node | `src/gimbal_node.cpp` | 50 Hz loop: drain replies → publish state → send one packet. |
-| Video node | `src/video_node.cpp` | GStreamer pipeline (via OpenCV `CAP_GSTREAMER`) → `sensor_msgs/Image` (bgr8). |
+| Transport | `udp_link.hpp`, `tcp_link.hpp` (interface: `gcu_link.hpp`) | `UdpLink` (local 2338 → pod 2337) and `TcpLink` (pod 2332, reconnects, re-frames the stream). Non-blocking. |
+| Control logic | `gimbal_controller.hpp/.cpp` | No ROS. Link tracking, modes, watchdog. Uses `control_mapper` (limits, units), `command_queue` (resending), `step_controller` (UI steps) and `carrier_attitude` (IMU conversion). |
+| Gimbal node | `src/gimbal_node.cpp` | ROS wiring. 50 Hz loop: drain replies → publish state → send one packet. |
+| Thermal | `thermal_palette.hpp`, `frame_splitter.hpp/.cpp` | No ROS. Palettes, crop colouring and scaling. |
+| Video node | `src/video_node.cpp` | ROS wiring. GStreamer pipeline (via OpenCV `CAP_GSTREAMER`) → `sensor_msgs/Image` (bgr8) and JPEG topics. |
 | Interfaces | `../z2mini_msgs` | `GimbalCommand`, `GimbalState`, `SetPipMode`. |
 
 ## Build (symlink install)
@@ -40,8 +42,10 @@ Optional: add `source ~/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/install/setup.
 
 ```bash
 colcon test --packages-select z2mini_gimbal
-colcon test-result --verbose       # expect 17 passed (RealPod uses the replies in test/data)
+colcon test-result --verbose       # expect 0 failures (RealPod uses the replies in test/data)
 ```
+
+The full procedure, including the checks on the real gimbal, is in [TESTING.md](../../TESTING.md).
 
 ## Run
 
@@ -253,8 +257,9 @@ show up as cold, set `thermal_invert: true`.
 ### Add a palette
 
 1. Add its name and colour stops (position 0–1, then R, G, B) to `kPalettes` in
-   `src/video_node.cpp`, and increase the array size.
+   `include/z2mini_gimbal/thermal_palette.hpp`, and increase the array size.
 2. Add the same stops to `app/z2mini_ui/src/lib/thermalPalette.js`, so the colour bar matches.
+   `python3 tools/check_palettes.py` (from the workspace root) compares the two.
 3. Rebuild with `colcon build --symlink-install` and restart the launch.
 
 ## Pod palette discovery (bench)
@@ -325,7 +330,10 @@ To go back to software colours: `ros2 param set /video_node thermal_colormap iro
 Safety behaviour:
 - Rates are clamped to `max_rate_deg_s` (bench default **10 deg/s**). Angles are clamped to the pitch, yaw and roll limits.
 - The watchdog marks control values invalid (status B2 = 0) if no command arrives for `command_timeout_s` (0.5 s).
-- A mode change or one-shot command is sent for `command_repeat` ticks, then at least one null tick follows.
+- Control values are only sent while the pod reports the requested mode, because the pod reads the same bytes as a speed or as an angle depending on its mode. If the pod is in another mode, the mode is ordered again every 0.5 s while commands arrive.
+- A mode change or one-shot order is sent `command_repeat` times, then until the pod confirms it, at most `command_max_repeat` times. A null packet follows.
+- When the link is lost, pending orders and motion targets are dropped. On reconnect the last chosen pic-in-pic mode is restored.
+- All timeouts use the steady clock, so system clock changes don't affect them.
 - Control values are invalid while the neutral command (0x03) is being sent, as the PDF requires.
 - The node logs the power-on orientation (upward/downward) and the pod code when the first reply arrives.
 
@@ -388,17 +396,19 @@ Run each step and check the result before going to the next one.
 
 The pod only obeys neutral (0x03) in head lock, head follow and orthoview. In angle (0x10), Euler
 (0x14), gaze, track and FPV it ignores it (PDF p17). `gimbal/recentre` therefore switches to head
-lock (0x11) first when needed. The node log shows `sending order 0x..`, `pod feedback: ... success/FAIL`
+lock (0x11) first when needed. In orthoview only yaw is centred; pitch stays straight down. The node log shows `sending order 0x..`, `pod feedback: ... success/FAIL`
 and `pod mode 0x.. -> 0x..` lines, which is what to look at when a command seems to do nothing.
 
 ## Known open points
 
+- The PDF gives two scales for the speed values: 0.1 deg/s per unit in the table (p4), but 0.01 deg/s in the head lock example (p23). The driver uses the table. See TESTING.md, step 5.1.
+- `thermal_roi` assumes a 1920x1080 stream and the default `pipeline` assumes H.264.
 - The PDF gives two velocity resolutions for the carrier frame (0.1 m/s in the table, 0.01 m/s in the appendix 1 example). The driver sends 0 for velocity and acceleration, so this does not matter yet.
 - The IMU → carrier conversion (REP-103 FLU/ENU → FRD with heading from north) has not been tested on a robot.
 - The thermal stream: the pod gives one RTSP stream, and the thermal view is selected with pic-in-pic. A second pipeline can be added later as another `video_node` instance.
 
 ## Portability
 
-- **Humble**: only core `rclcpp`, `sensor_msgs` and `std_srvs` are used. There is no cv_bridge dependency (the image is filled by hand). The code is C++17.
+- **ROS version**: needs Iron or newer, because `video_node` uses `add_post_set_parameters_callback`. Only Jazzy has been tested. There is no cv_bridge dependency (the image is filled by hand). The code is C++17.
 - **ARM**: the protocol code is endian-independent and the build has no `-march=native`. Swap `avdec_h264` in `pipeline` for `nvv4l2decoder` (Jetson), `v4l2h264dec` (Raspberry Pi) or `mppvideodec` (Rockchip). The OpenCV build must have GStreamer enabled.
 - **Network**: give the robot's wired port a static 192.168.123.x/24 address that no other device uses (the pod is 108), for example `nmcli con mod <con> ipv4.method manual ipv4.addresses 192.168.123.100/24`.

@@ -12,7 +12,9 @@ Tested on ROS 2 Jazzy / Ubuntu 24.04 (x86_64).
 | [`src/z2mini_gimbal`](src/z2mini_gimbal/README.md) | Driver: `gimbal_node` (control and state) and `video_node` (RTSP to ROS images) |
 | `src/z2mini_msgs` | Message and service definitions |
 | [`app/z2mini_ui`](app/z2mini_ui/README.md) | Web UI (React + Vite), connects through rosbridge |
-| `gcu_ping.py` | Standalone connection check, no ROS needed |
+| `gcu_ping.py` | Connection check, no ROS needed |
+| `tools/check_palettes.py` | Checks that the driver and web UI palettes match |
+| [`TESTING.md`](TESTING.md) | Test steps, with and without the gimbal |
 
 ## Network
 
@@ -27,7 +29,8 @@ python3 gcu_ping.py      # expect a reply with "CRC ok"
 Stop `gimbal_node` before running `gcu_ping.py`: both use UDP port 2338.
 
 If your pod has a different address, change `pod_ip` and `rtsp_url` in
-[`params.yaml`](src/z2mini_gimbal/config/params.yaml). `gcu_ping.py` has its own `IP` constant.
+[`params.yaml`](src/z2mini_gimbal/config/params.yaml), and pass it to the check:
+`python3 gcu_ping.py <ip>`. The factory default is `192.168.144.108`.
 
 ## Build
 
@@ -113,6 +116,8 @@ colcon test --packages-select z2mini_gimbal
 colcon test-result --verbose
 ```
 
+See [TESTING.md](TESTING.md) for the full procedure, including the checks on the real gimbal.
+
 ## More documentation
 
 - [Driver README](src/z2mini_gimbal/README.md): all topics, services and parameters, command
@@ -121,4 +126,4 @@ colcon test-result --verbose
 
 ## License
 
-Both ROS packages declare Apache-2.0 in their `package.xml`.
+Apache-2.0, see [LICENSE](LICENSE).

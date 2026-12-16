@@ -6,7 +6,8 @@ gimbal_node:
     protocol_version: 2
     command_timeout_s: 0.5      # no new command -> control values marked invalid
     link_timeout_s: 0.5
-    command_repeat: 3           # ticks a mode/one-shot command is repeated before returning to null
+    command_repeat: 3           # packets every mode/one-shot order is sent in at least
+    command_max_repeat: 25      # ... and at most, while the pod has not confirmed it
     # --- bench-safe limits; pod hardware: 150 deg/s, pitch -110..+120, yaw +-140
     max_rate_deg_s: 10.0
     pitch_min_deg: -110.0
@@ -39,7 +40,7 @@ video_node:
     publish_compressed: false
     rgb_topic: "/z2_rgb_cam/compressed"
     thermal_topic: "/z2_thermal_cam/compressed"
-    thermal_roi: [1280, 0, 640, 480]   # x, y, w, h of the thermal inset in the 1920x1080 frame
+    thermal_roi: [1280, 0, 640, 480]   # x, y, w, h of the thermal inset; change it if the stream is not 1920x1080
     jpeg_quality: 80
     compressed_max_fps: 15.0
     rgb_compressed_width: 1280      # 0 = full 1920
@@ -47,6 +48,7 @@ video_node:
                                     # | lava | red_hot | green_hot | pod (= as sent by the pod)
     thermal_invert: false           # set true if hot shows up as cold
     reconnect_s: 2.0
+    # H.264 only. For an H.265 stream use rtph265depay ! h265parse ! avdec_h265.
     pipeline: >-
       rtspsrc location={url} protocols={transport} latency=0 ! rtph264depay ! h264parse !
       avdec_h264 ! videoconvert ! video/x-raw,format=BGR ! appsink drop=true sync=false max-buffers=1

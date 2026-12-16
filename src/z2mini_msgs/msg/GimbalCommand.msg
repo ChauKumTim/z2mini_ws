@@ -1,5 +1,5 @@
-# Gimbal command in SI units (rad, rad/s). The sign of each axis on the real pod is
-# confirmed during the bench test (see z2mini_gimbal README, "Results to fill in").
+# Gimbal command in SI units (rad, rad/s). Bench-verified signs: positive pitch
+# turns up, positive yaw turns right (see z2mini_gimbal README, "Bench results").
 std_msgs/Header header
 
 # mode: MODE_KEEP leaves the pod's current mode untouched (only the control values are sent).

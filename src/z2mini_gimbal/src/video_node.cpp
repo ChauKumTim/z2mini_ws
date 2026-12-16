@@ -6,87 +6,30 @@
 // The pod sends ONE stream. With split_pip, the pod is expected in pic-in-pic mode 1 (visible
 // full screen + thermal inset) and each frame is split into an RGB topic and a thermal topic
 // (the inset crop, false-coloured with a selectable palette).
-#include <algorithm>
-#include <array>
 #include <atomic>
 #include <chrono>
-#include <cmath>
 #include <memory>
+#include <stdexcept>
 #include <string>
 #include <thread>
 #include <vector>
 
 #include <opencv2/imgcodecs.hpp>
-#include <opencv2/imgproc.hpp>
 #include <opencv2/videoio.hpp>
 
+#include "rcl_interfaces/msg/set_parameters_result.hpp"
 #include "rclcpp/rclcpp.hpp"
 #include "sensor_msgs/image_encodings.hpp"
 #include "sensor_msgs/msg/compressed_image.hpp"
 #include "sensor_msgs/msg/image.hpp"
 #include "std_msgs/msg/string.hpp"
 #include "std_srvs/srv/trigger.hpp"
+#include "z2mini_gimbal/frame_splitter.hpp"
+#include "z2mini_gimbal/thermal_palette.hpp"
 
-namespace
-{
-struct Stop {double pos; uint8_t r, g, b;};
-struct Palette {const char * name; std::vector<Stop> stops;};
-
-// Keep in sync with app/z2mini_ui/src/lib/thermalPalette.js (same stops -> same colours).
-// "pod" has no stops: the crop is published as the pod sends it (pod palette, order 0x2A).
-const std::array<Palette, 11> kPalettes = {{
-  {"iron", {{0.00, 10, 0, 48}, {0.12, 26, 10, 92}, {0.30, 90, 12, 158}, {0.50, 192, 24, 122},
-    {0.66, 232, 69, 42}, {0.80, 248, 143, 10}, {0.92, 253, 224, 71}, {1.00, 255, 255, 255}}},
-  {"inferno", {{0.00, 0, 0, 4}, {0.25, 87, 16, 110}, {0.50, 188, 55, 84}, {0.75, 249, 142, 9},
-    {1.00, 252, 255, 164}}},
-  {"jet", {{0.000, 0, 0, 127}, {0.125, 0, 0, 255}, {0.375, 0, 255, 255}, {0.625, 255, 255, 0},
-    {0.875, 255, 0, 0}, {1.000, 127, 0, 0}}},
-  {"white_hot", {{0.0, 0, 0, 0}, {1.0, 255, 255, 255}}},
-  {"black_hot", {{0.0, 255, 255, 255}, {1.0, 0, 0, 0}}},
-  {"rainbow", {{0.00, 0, 0, 130}, {0.20, 0, 90, 255}, {0.40, 0, 210, 200}, {0.60, 60, 220, 40},
-    {0.80, 255, 220, 0}, {1.00, 230, 20, 20}}},
-  {"arctic", {{0.00, 8, 12, 70}, {0.25, 20, 80, 190}, {0.50, 70, 200, 235},
-    {0.70, 150, 150, 150}, {0.85, 240, 160, 40}, {1.00, 255, 240, 170}}},
-  {"lava", {{0.00, 0, 0, 0}, {0.25, 70, 0, 10}, {0.50, 180, 20, 0}, {0.75, 255, 120, 0},
-    {0.90, 255, 220, 60}, {1.00, 255, 255, 255}}},
-  {"red_hot", {{0.00, 0, 0, 0}, {0.75, 200, 200, 200}, {0.85, 255, 90, 60}, {1.00, 255, 0, 0}}},
-  {"green_hot", {{0.00, 0, 0, 0}, {0.50, 0, 120, 30}, {0.80, 60, 230, 70}, {1.00, 225, 255, 215}}},
-  {"pod", {}},
-}};
-
-// 1x256 BGR lookup table for cv::applyColorMap (0 = coldest, 255 = hottest).
-cv::Mat make_lut(const Palette & p)
-{
-  if (p.stops.size() < 2) {return cv::Mat();}  // pass-through palette
-  cv::Mat lut(1, 256, CV_8UC3);
-  for (int i = 0; i < 256; ++i) {
-    const double x = i / 255.0;
-    size_t k = 0;
-    while (k + 2 < p.stops.size() && x > p.stops[k + 1].pos) {++k;}
-    const Stop & a = p.stops[k];
-    const Stop & b = p.stops[k + 1];
-    const double f = std::clamp((x - a.pos) / std::max(1e-9, b.pos - a.pos), 0.0, 1.0);
-    auto mix = [f](uint8_t u, uint8_t v) {return cv::saturate_cast<uint8_t>(u + (v - u) * f);};
-    lut.at<cv::Vec3b>(0, i) = cv::Vec3b(mix(a.b, b.b), mix(a.g, b.g), mix(a.r, b.r));
-  }
-  return lut;
-}
-
-int palette_index(const std::string & name)
-{
-  for (size_t i = 0; i < kPalettes.size(); ++i) {
-    if (name == kPalettes[i].name) {return static_cast<int>(i);}
-  }
-  return -1;
-}
-
-std::string palette_names()
-{
-  std::string s;
-  for (const auto & p : kPalettes) {s += (s.empty() ? "" : ", ") + std::string(p.name);}
-  return s;
-}
-}  // namespace
+using z2mini_gimbal::kPalettes;
+using z2mini_gimbal::palette_index;
+using z2mini_gimbal::palette_names;
 
 class VideoNode : public rclcpp::Node
 {
@@ -122,7 +65,8 @@ public:
     const auto cmap = declare_parameter<std::string>("thermal_colormap", "iron");
     if (palette_index(cmap) < 0) {throw std::runtime_error("unknown thermal_colormap " + cmap);}
     palette_ = palette_index(cmap);
-    for (const auto & p : kPalettes) {luts_.push_back(make_lut(p));}
+    check_parameters();
+    for (const auto & p : kPalettes) {luts_.push_back(z2mini_gimbal::to_cv_lut(p));}
 
     replace(pipeline_, "{url}", url_);
     replace(pipeline_, "{transport}", transport_);
@@ -185,6 +129,18 @@ public:
   }
 
 private:
+  void check_parameters() const
+  {
+    auto require = [](bool ok, const char * what) {if (!ok) {throw std::runtime_error(what);}};
+    require(transport_ == "tcp" || transport_ == "udp", "transport must be 'tcp' or 'udp'");
+    require(retry_s_ > 0.0, "reconnect_s must be > 0");
+    require(max_fps_ > 0.0, "compressed_max_fps must be > 0");
+    require(jpeg_quality_ >= 0 && jpeg_quality_ <= 100, "jpeg_quality must be 0..100");
+    require(rgb_width_ >= 0, "rgb_compressed_width must be >= 0 (0 = full width)");
+    require(roi_.x >= 0 && roi_.y >= 0 && roi_.width > 0 && roi_.height > 0,
+      "thermal_roi must have x, y >= 0 and width, height > 0");
+  }
+
   static void replace(std::string & s, const std::string & k, const std::string & v)
   {
     for (size_t p = s.find(k); p != std::string::npos; p = s.find(k, p + v.size())) {
@@ -273,14 +229,7 @@ private:
   void publish_split(const cv::Mat & frame, const rclcpp::Time & stamp)
   {
     if (rgb_pub_->get_subscription_count() > 0) {
-      if (rgb_width_ > 0 && rgb_width_ < frame.cols) {
-        cv::Mat small;
-        const int h = static_cast<int>(std::lround(frame.rows * static_cast<double>(rgb_width_) / frame.cols));
-        cv::resize(frame, small, cv::Size(rgb_width_, h), 0, 0, cv::INTER_AREA);
-        publish_jpeg(*rgb_pub_, small, stamp);
-      } else {
-        publish_jpeg(*rgb_pub_, frame, stamp);
-      }
+      publish_jpeg(*rgb_pub_, z2mini_gimbal::shrink_to_width(frame, rgb_width_), stamp);
     }
     if (thermal_pub_->get_subscription_count() > 0) {
       const cv::Rect r = roi_ & cv::Rect(0, 0, frame.cols, frame.rows);
@@ -291,17 +240,8 @@ private:
                     r.height);
       }
       if (r.area() <= 0) {return;}
-      if (luts_[palette_].empty()) {  // "pod": keep the pod's own colours
-        publish_jpeg(*thermal_pub_, frame(r).clone(), stamp);
-        return;
-      }
-      cv::Mat gray, gray3, colour;
-      cv::cvtColor(frame(r), gray, cv::COLOR_BGR2GRAY);
-      if (thermal_invert_) {cv::bitwise_not(gray, gray);}
-      // cv::LUT, not applyColorMap: OpenCV 4.6's applyColorMap rejects a 1x256 user table.
-      cv::cvtColor(gray, gray3, cv::COLOR_GRAY2BGR);
-      cv::LUT(gray3, luts_[palette_], colour);
-      publish_jpeg(*thermal_pub_, colour, stamp);
+      publish_jpeg(*thermal_pub_,
+                   z2mini_gimbal::colourise(frame(r), luts_[palette_], thermal_invert_), stamp);
     }
   }
 

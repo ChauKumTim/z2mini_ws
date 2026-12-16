@@ -29,7 +29,10 @@ The page connects to `ws://<page host>:9090`. Override it with `?ros=ws://IP:909
 ## Files
 - `src/services/rosbridge.js`: connection, reconnect, camera subscription and service calls (trimmed from tmms_ui)
 - `src/lib/rosCdr.js`: CompressedImage CDR decoder (from tmms_ui)
-- `src/lib/thermalPalette.js`: palette colour stops. These must match `kPalettes` in `video_node.cpp`.
-- `src/components/`: `CameraPane`, `ThermalBar`, `ControlPanel`
+- `src/lib/thermalPalette.js`: palette colour stops. These must match `kPalettes` in `thermal_palette.hpp`; `tools/check_palettes.py` compares them.
+- `src/hooks/`: `useRosConnected`, `useCameraFeed`, `usePing`
+- `src/components/`: `CameraPane`, `ThermalBar`, `ControlPanel`, `HoldButton`
+
+Run `npm run lint` to check the code.
 
 Version pins (React 18, Vite 5) work with the Node 18 on this machine. tmms_ui's Vite 8 needs Node 20.19 or newer.

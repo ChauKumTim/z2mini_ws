@@ -1,0 +1,47 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  driver:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          apt-get update
+          rosdep update
+          rosdep install --from-paths src -y --ignore-src
+      - name: Build
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          colcon build
+      - name: Test
+        run: |
+          source install/setup.bash
+          colcon test --packages-select z2mini_gimbal
+          colcon test-result --verbose
+      - name: Python checks
+        run: |
+          python3 src/z2mini_gimbal/test/test_gcu_packet.py
+          python3 tools/check_palettes.py
+  web-ui:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: app/z2mini_ui
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build

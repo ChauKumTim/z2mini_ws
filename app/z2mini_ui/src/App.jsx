@@ -1,24 +1,12 @@
 import { useEffect, useState } from 'react'
-import { ros, rosUrl, subscribe, TOPICS } from './services/rosbridge'
+import { rosUrl, subscribe, TOPICS } from './services/rosbridge'
+import { useRosConnected } from './hooks/useRosConnected'
 import { CameraPane } from './components/CameraPane'
 import { ThermalBar } from './components/ThermalBar'
 import { ControlPanel } from './components/ControlPanel'
 
 // Thermal pane height as a fraction of the RGB pane height (smaller thermal -> bigger RGB).
 const THERMAL_SCALE = 0.6
-
-function useRosConnected() {
-  const [connected, setConnected] = useState(ros.isConnected)
-  useEffect(() => {
-    const on = () => setConnected(true)
-    const off = () => setConnected(false)
-    ros.on('connection', on)
-    ros.on('close', off)
-    ros.on('error', off)
-    return () => { ros.off('connection', on); ros.off('close', off); ros.off('error', off) }
-  }, [])
-  return connected
-}
 
 export default function App() {
   const connected = useRosConnected()
