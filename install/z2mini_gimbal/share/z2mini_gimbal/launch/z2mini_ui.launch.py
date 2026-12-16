@@ -1,1 +1,0 @@
-/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/src/z2mini_gimbal/launch/z2mini_ui.launch.py

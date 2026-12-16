@@ -1,6 +1,0 @@
-source;share/z2mini_gimbal/hook/cmake_prefix_path.dsv
-source;share/z2mini_gimbal/hook/cmake_prefix_path.sh
-source;share/z2mini_gimbal/local_setup.bash
-source;share/z2mini_gimbal/local_setup.dsv
-source;share/z2mini_gimbal/local_setup.sh
-source;share/z2mini_gimbal/local_setup.zsh

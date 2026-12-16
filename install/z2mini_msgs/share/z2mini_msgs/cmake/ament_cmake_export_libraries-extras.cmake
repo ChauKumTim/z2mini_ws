@@ -1,1 +1,0 @@
-/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/ament_cmake_export_libraries/ament_cmake_export_libraries-extras.cmake

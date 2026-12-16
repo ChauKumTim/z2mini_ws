@@ -1,1 +1,0 @@
-/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
