@@ -1,0 +1,36 @@
+# colcon output (workspace root only)
+/build/
+/install/
+/log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Vite (app/z2mini_ui); package-lock.json stays tracked
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# ROS bags
+rosbag2_*/
+*.mcap
+*.db3
+
+# Editors, tooling and OS
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.swp
+*~
+.DS_Store
