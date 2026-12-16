@@ -1,5 +1,7 @@
 # z2mini_ws
 
+Workspace is Claude-assisted. Not reviewed.
+
 ROS 2 workspace for the Xianfei **Z-2Mini** gimbal camera: a C++ driver for gimbal control and
 video over Ethernet, plus a web UI with RGB and thermal views.
 
