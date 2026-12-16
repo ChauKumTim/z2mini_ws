@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/intern/Desktop/kumtim/all_ws/z2mini_ws/z2mini_ws/build/z2mini_msgs/rosidl_generator_py/z2mini_msgs/z2mini_msgs_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "z2mini_msgs_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.12/site-packages/z2mini_msgs")
