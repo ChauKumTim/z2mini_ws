@@ -16,11 +16,11 @@ Tested on ROS 2 Jazzy / Ubuntu 24.04 (x86_64).
 
 ## Network
 
-The pod's address is `192.168.144.108`. Give your wired port a static address on the same subnet,
-for example `192.168.144.100/24`, then check the connection:
+The pod's address is `192.168.123.108`. Give your wired port a static address on the same subnet,
+for example `192.168.123.100/24`, then check the connection:
 
 ```bash
-ping -c 3 192.168.144.108
+ping -c 3 192.168.123.108
 python3 gcu_ping.py      # expect a reply with "CRC ok"
 ```
 

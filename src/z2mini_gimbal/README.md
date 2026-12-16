@@ -142,7 +142,7 @@ Every service reply only means the command was **queued**. Terminal 1 shows whet
 
 | Check | Command | Expect |
 |---|---|---|
-| Pod reachable | `ping -c 3 192.168.144.108` | replies, < 1 ms |
+| Pod reachable | `ping -c 3 192.168.123.108` | replies, < 1 ms |
 | Nodes running | `ros2 node list` | `/gimbal_node`, `/video_node` |
 | Link up | `ros2 topic echo /gimbal/state --field link_ok --once` | `True` |
 | Current mode | `ros2 topic echo /gimbal/state --field mode --once` | 16 angle, 17 head lock, 18 head follow, 20 Euler |
@@ -292,7 +292,7 @@ See `config/params.yaml`. The important ones:
 
 Run each step and check the result before going to the next one.
 
-1. **Network**: `ping 192.168.144.108` (wired port `enp63s0` = 192.168.144.100/24).
+1. **Network**: `ping 192.168.123.108` (wired port `enp63s0` = 192.168.123.100/24).
 2. **Capture real replies (gimbal does not move)**: with no node running, run `python3 src/z2mini_gimbal/scripts/capture_replies.py`. Then rebuild and run the tests. `RealPod.CapturedRepliesDecode` now runs on the replies instead of being skipped.
 3. **Start**: `ros2 launch z2mini_gimbal z2mini.launch.py video:=false`. The log should show `pod linked: ... power-on UPWARD ... pod_code 52`.
 4. **State**: `ros2 topic echo gimbal/state`. Expect `link_ok: true`, `mode: 18` (head follow), and `pod_code: 52`.
@@ -348,4 +348,4 @@ and `pod mode 0x.. -> 0x..` lines, which is what to look at when a command seems
 
 - **Humble**: only core `rclcpp`, `sensor_msgs` and `std_srvs` are used. There is no cv_bridge dependency (the image is filled by hand). The code is C++17.
 - **ARM**: the protocol code is endian-independent and the build has no `-march=native`. Swap `avdec_h264` in `pipeline` for `nvv4l2decoder` (Jetson), `v4l2h264dec` (Raspberry Pi) or `mppvideodec` (Rockchip). The OpenCV build must have GStreamer enabled.
-- **Network**: give the robot's wired port a static 192.168.144.x/24 address that 108, 121 and 1 do not use, for example `nmcli con mod <con> ipv4.method manual ipv4.addresses 192.168.144.100/24`.
+- **Network**: give the robot's wired port a static 192.168.123.x/24 address that no other device uses (the pod is 108), for example `nmcli con mod <con> ipv4.method manual ipv4.addresses 192.168.123.100/24`.

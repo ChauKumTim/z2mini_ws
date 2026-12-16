@@ -3,7 +3,7 @@
 test/data/reply_<i>.hex. Null commands only: the gimbal does not move.
 Stop gimbal_node first (it owns local port 2338)."""
 import os, socket, struct, sys, time
-IP = sys.argv[1] if len(sys.argv) > 1 else "192.168.144.108"
+IP = sys.argv[1] if len(sys.argv) > 1 else "192.168.123.108"
 N = int(sys.argv[2]) if len(sys.argv) > 2 else 5
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "test", "data")
 T = [0x0000,0x1021,0x2042,0x3063,0x4084,0x50a5,0x60c6,0x70e7,0x8108,0x9129,0xa14a,0xb16b,0xc18c,0xd1ad,0xe1ce,0xf1ef]

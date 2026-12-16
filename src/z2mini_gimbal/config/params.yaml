@@ -1,6 +1,6 @@
 gimbal_node:
   ros__parameters:
-    pod_ip: "192.168.144.108"
+    pod_ip: "192.168.123.108"
     transport: "udp"            # udp (pod 2337, local 2338) | tcp (pod 2332)
     rate_hz: 50.0               # protocol wants 30-50 Hz
     protocol_version: 2
@@ -29,7 +29,7 @@ gimbal_node:
 
 video_node:
   ros__parameters:
-    rtsp_url: "rtsp://192.168.144.108"
+    rtsp_url: "rtsp://192.168.123.108"
     transport: "tcp"
     frame_id: "camera_optical_frame"
     topic: "/z2_camera/image_raw"   # the single, unsplit input stream (sensor_msgs/Image)

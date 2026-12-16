@@ -49,7 +49,7 @@ public:
   GimbalNode()
   : Node("gimbal_node")
   {
-    pod_ip_ = declare_parameter<std::string>("pod_ip", "192.168.144.108");
+    pod_ip_ = declare_parameter<std::string>("pod_ip", "192.168.123.108");
     transport_ = declare_parameter<std::string>("transport", "udp");
     udp_remote_port_ = static_cast<uint16_t>(declare_parameter<int>("udp_remote_port", 2337));
     udp_local_port_ = static_cast<uint16_t>(declare_parameter<int>("udp_local_port", 2338));

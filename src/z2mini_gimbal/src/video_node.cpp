@@ -79,7 +79,7 @@ public:
   VideoNode()
   : Node("video_node")
   {
-    url_ = declare_parameter<std::string>("rtsp_url", "rtsp://192.168.144.108");
+    url_ = declare_parameter<std::string>("rtsp_url", "rtsp://192.168.123.108");
     transport_ = declare_parameter<std::string>("transport", "tcp");  // tcp | udp
     // {url} and {transport} are substituted. The tail must end in BGR caps + appsink.
     pipeline_ = declare_parameter<std::string>(
